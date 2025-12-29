@@ -36,6 +36,62 @@ Standardization: consistent format ensures predictable filtering behavior.
 
 ANN vs exact search: ANN (HNSW, IVF, PQ) for large datasets; exact for small datasets or high precision.
 
+## HNSW (Hierarchical Navigable Small World)
+
+How it works: Builds a graph where vectors are nodes, connecting nearby vectors. Uses a hierarchical structure to quickly navigate to approximate nearest neighbors.
+
+Pros:
+
+Extremely fast search for high-dimensional data.
+
+Good recall (accuracy) even for ANN searches.
+
+Supports dynamic insertions and deletions efficiently.
+
+Cons:
+
+Index can be memory-intensive.
+
+Construction time is higher for very large datasets.
+
+Use cases: Real-time RAG, large-scale NLP embeddings.
+
+## IVF (Inverted File / Inverted Index)
+
+How it works: Clusters vectors into n centroids (e.g., via k-means). At query time, only searches vectors in the closest cluster(s). Often used with a secondary method like PQ.
+
+Pros:
+
+Reduces search space drastically.
+
+Scalable for millions of vectors.
+
+Cons:
+
+Requires clustering during index construction.
+
+Approximate, may miss some neighbors if cluster assignment isn’t perfect.
+
+Use cases: Large datasets where memory is constrained.
+
+## PQ (Product Quantization)
+
+How it works: Compresses vectors into shorter codes by splitting them into sub-vectors and quantizing each. Approximate distances can then be computed on compressed codes.
+
+Pros:
+
+Reduces memory/storage usage significantly.
+
+Speeds up ANN search.
+
+Cons:
+
+Some loss in accuracy due to compression.
+
+Often combined with IVF for best performance.
+
+Use cases: High-dimensional embeddings with tight memory constraints.
+
 Batch indexing: Useful for initial large dataset ingestion.
 
 Reindexing strategy: How to handle updates, deletions, or new documents without downtime.
