@@ -171,3 +171,159 @@ Union of:
 * Semantic retrieval
 * Editorial rules
 * Fresh content boost
+
+
+## 5. Ranking Models
+
+### 5.1 Primary Ranking (Non-LLM)
+
+Still best for scale:
+
+* GBDT (XGBoost / LightGBM)
+* Deep ranking models
+* Two-tower + cross-encoder hybrids
+
+Features:
+
+* User embedding
+* Song embedding
+* Interaction history
+* Context features
+* Popularity decay
+
+### 5.2 LLM-Enhanced Re-Ranking (Selective)
+
+Apply **only to top N (e.g. 50)**
+
+LLM inputs:
+
+* User intent
+* Short user history summary
+* Candidate song metadata
+
+LLM outputs:
+
+* Relevance score
+* Diversity suggestions
+* Reasoning trace (optional)
+
+> ⚠️ Use carefully due to latency & cost
+
+## 6. LLM Usage Patterns (Key Design Choices)
+
+### Pattern 1: LLM as **Intent Interpreter**
+
+* Parse vague natural language
+* Convert to structured constraints
+
+### Pattern 2: LLM as **Embedding Generator**
+
+* Lyrics → song embeddings
+* Query → semantic embedding
+* Playlist → theme embedding
+
+### Pattern 3: LLM as **Reasoner**
+
+* Why this song?
+* Why this playlist order?
+* Cold start user bootstrapping
+
+### Pattern 4: LLM as **Orchestrator**
+
+* Choose which recommender to use
+* Decide exploration vs exploitation
+
+
+## 7. Evaluation Strategy
+
+### 7.1 Offline Evaluation
+
+Classic metrics:
+
+* Precision@K
+* Recall@K
+* NDCG
+* Coverage
+* Novelty / diversity
+
+LLM-specific:
+
+* Intent match accuracy
+* Semantic relevance (human-rated)
+
+### 7.2 Online Evaluation (Critical)
+
+* A/B testing
+* Interleaving tests
+* Guardrail metrics:
+
+  * Skip rate
+  * Session abandonment
+  * Latency
+
+### 7.3 Human-in-the-Loop
+
+Especially for LLM outputs:
+
+* Sampled playlist review
+* Explanation quality
+* Hallucination checks
+
+## 8. Deployment Architecture
+
+### 8.1 Online Serving
+
+* Candidate retrieval → low latency (<50ms)
+* Ranking → <100ms
+* LLM calls:
+
+  * Cached
+  * Batched
+  * Only when needed
+
+### 8.2 Caching Strategy
+
+* Embeddings (static)
+* Popular queries
+* Playlist generation results
+
+### 8.3 Cost Control
+
+* Smaller LLM for intent parsing
+* Larger LLM only for:
+
+  * Playlist creation
+  * Conversational sessions
+
+## 9. Monitoring & Maintenance
+
+### 9.1 Model Monitoring
+
+* Drift detection (embeddings & features)
+* Performance decay
+* Cold-start success rate
+
+### 9.2 LLM-Specific Monitoring
+
+* Hallucination rate
+* Unsafe or irrelevant outputs
+* Prompt regressions
+
+### 9.3 Feedback Loops
+
+* Use user skips & likes to:
+
+  * Fine-tune embeddings
+  * Update ranking weights
+  * Improve prompt templates
+
+# 10. Future Enhancements
+
+* Multimodal models (audio + text)
+* Personalized prompt tuning
+* Reinforcement learning with human feedback (RLHF)
+* Generative playlists (story-driven listening)
+
+# 11. Resume-Ready Summary (Optional)
+
+> Designed an end-to-end hybrid song recommendation system integrating collaborative filtering, deep ranking models, and LLM-based semantic understanding. Leveraged LLMs for intent parsing, lyric-based embeddings, conversational recommendations, and explainable outputs while maintaining scalable non-LLM ranking for production deployment.
