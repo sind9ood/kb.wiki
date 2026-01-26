@@ -1,4 +1,4 @@
-## ata parallelization
+## Data parallelization
 * Batching: Static batching VS In-flight batching
 ## Model parallelization
 * Pipeline parallelization: Shard model into chunks. each chunk comprises a subset of layers
