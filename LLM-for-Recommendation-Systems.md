@@ -1,14 +1,14 @@
-# Summary
+## Summary
 ## •	Usage
-#### prompt-driven candidate retrieval
-#### language-native ranking
-#### RAG
-#### conversational recommendation
+*	prompt-driven candidate retrieval
+*	language-native ranking
+*	RAG
+*	conversational recommendation
 ## •	Benefits
-#### enhances personalization, semantic alignment, interpretability
-#### zero-shot/few-shot reasoning, covers cold-start and long-tail scenarios
+*	enhances personalization, semantic alignment, interpretability
+*	zero-shot/few-shot reasoning, covers cold-start and long-tail scenarios
 
-# Key Components
+## Key Components
 ###	Candidate generation
 ###	Scoring and ranking
 *	Input: additional user-item interactions
@@ -17,7 +17,7 @@
 *	Diversity
 *	Recency
 
-# Challenges 1: Data-Centric
+## Challenges 1: Data-Centric
 ### 	Cold Start
 *	Generative Recommenders: 𝑟𝑢𝑖 = LLM(“User profile: ”+𝑥𝑢 +“ Item: ”+𝑥𝑖)
 > - Prompt-based conditioning: More interpretability
@@ -45,7 +45,7 @@ metadata (𝑥meta), and user interaction histories or behavioral traces (𝑥be
 *	Cross-Modal Alignment via Pretraining: (e.g.) text  image
 	Multimodal Imputation
 
-# Challenges 2: Modeling and Algorithmic
+## Challenges 2: Modeling and Algorithmic
 ### 	Personalization vs. Generalization
 *	Instruction-Tuned Generalization 
 ### 	Scalability of Deep Models
@@ -57,7 +57,7 @@ metadata (𝑥meta), and user interaction histories or behavioral traces (𝑥be
 *	Tail-Aware Few-Shot Prompting
 *	Multimodal Tail Representation
 
-# Challenges 3: Evaluation and Experimentation
+## Challenges 3: Evaluation and Experimentation
 ###	Offline-Online Gap
 *	Counterfactual Evaluation via Prompt-Based Simulators
 *	Offline Metric Recalibration via Generative Relevance Scoring
@@ -67,14 +67,14 @@ metadata (𝑥meta), and user interaction histories or behavioral traces (𝑥be
 ###	Sparse Conversion Labels
 ###	Balancing Immediate Engagement with Long-Term User Value
 
-# Challenges 4: Privacy, Security, and Regulatory Challenges
+## Challenges 4: Privacy, Security, and Regulatory Challenges
 ###	User Data Sensitivity
 *	Synthetic user generation
 ###	Compliance with Laws
 ###	Differential Privacy and Federated Learning
 ###	Data Access and Governance
 
-# Limitations & Open Challenges
+## Limitations & Open Challenges
 ###	Latency and Throughput Bottlenecks
 ###	Operational Cost
 ###	Hallucination and Semantic Misalignment
