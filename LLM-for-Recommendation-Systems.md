@@ -1,9 +1,9 @@
 # Summary
 ## •	Usage
-o	prompt-driven candidate retrieval
-o	language-native ranking
-o	RAG
-o	conversational recommendation
+#### o	prompt-driven candidate retrieval
+#### o	language-native ranking
+#### o	RAG
+#### o	conversational recommendation
 ## •	Benefits
 o	enhances personalization, semantic alignment, interpretability
 o	zero-shot/few-shot reasoning, covers cold-start and long-tail scenarios
