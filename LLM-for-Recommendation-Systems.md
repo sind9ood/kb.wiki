@@ -20,8 +20,10 @@
 ## Challenges 1: Data-Centric
 ### 	Cold Start
 *	Generative Recommenders: 𝑟𝑢𝑖 = LLM(“User profile: ”+𝑥𝑢 +“ Item: ”+𝑥𝑖)
+`
 > - Prompt-based conditioning: More interpretability
 > - RAG
+`
 *	Zero-Shot Personalization
 >  - Generate embeddings from LLM  Train Recommender
 *	Synthetic data generation (GPTRec and PromptRec)
