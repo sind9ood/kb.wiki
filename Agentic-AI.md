@@ -1,5 +1,6 @@
 ### Foundation Models (Cognition Layer)
 ### Planning, Reasoning & Control
+* Instruction prompt (vis ADK or Playbook) VS flow/page design (Dialogflow)
 ### Knowledge & Infrastructure
 ### Infrastructure & Systems
 ### Tool Use & Action Layer
@@ -13,7 +14,9 @@
 * Don't expose sensitive information like acc number
 ### Evaluation & Monitoring
 * Monitoring: Tool failure tracking
-* Evaluation: Next Route, Tool calls, States, Success criteria, Simulation environments
+* Evaluation: Next Route, Tool calls, States, Success criteria, 
+> Simulation environment, Grounded on historical data
+> Test case management/generation
 ### Human Interface
 * Chat UI
 * Feedback loops
