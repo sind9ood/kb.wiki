@@ -108,7 +108,7 @@ Tools:
 `OpenAI Evals-style frameworks`
 `Custom eval pipelines`
 
-9. Experiment Tracking & Reproducibility
+## 9. Experiment Tracking & Reproducibility
 #### Tracking
 * Weights & Biases
 * MLflow
@@ -118,7 +118,7 @@ Tools:
 * Dataset versioning
 * Model card documentation
 
-10. Deployment & Inference Optimization (post-training)
+## 10. Deployment & Inference Optimization (post-training)
 #### Model Serving
 * vLLM
 * TGI (Text Generation Inference)
@@ -130,21 +130,7 @@ Tools:
 * Continuous batching
 * Quantized inference (AWQ, GPTQ)
 
-11. Cost Optimization & Scaling
-#### Cost Levers
-* Sequence length reduction
-* PEFT vs full FT
-* Checkpoint reuse
-* Spot instances
-* Model size vs quality trade-off
-
-#### Cloud / Infra
-* AWS / GCP / Azure
-* Slurm
-* Kubernetes
-* Ray
-
-## 12. Advanced / Research-Level Topics (optional but powerful)
+## 11. Advanced / Research-Level Topics (optional but powerful)
 * Mixture of Experts (MoE)
 * Continual fine-tuning & catastrophic forgetting
 * Multi-adapter routing
