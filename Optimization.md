@@ -8,7 +8,7 @@
 * Multi-head attention
 * Multi query attention (shares K/V vectors)
 * Flash attention
-## Model reduction: distillation, quantization
+## Model reduction: distillation, quantization, compression
 * Distillation
 > Soft assignment, Synthetic data generation from teacher model
 * Quantization
