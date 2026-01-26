@@ -8,7 +8,7 @@
 ### Memory Systems
 * Short term memory: Session state - Direct access or through callback context
 ### Agent orchestration and coordination
-* Hierarchical: Root agent vs sub agents
+* Hierarchical: Root agent vs Sub agents
 ### Safety, Alignment & Governance
 * Design the roles of help desk agents with allowed activities
 * Don't expose sensitive information like acc number
