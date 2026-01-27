@@ -32,3 +32,14 @@
 * Statistical methods (IQR, z-score)
 * Domain knowledge
 * Robust models (Huber loss, trees)
+
+## Data Leakage
+#### Typical questions
+* What is data leakage? Give examples. How do you prevent it?
+`when information from outside the training dataset is used to create the model. This typically involves using data that would not actually be available at the time of prediction in a real-world scenario.`
+* Examples: Using Future Information, Target Leakage via Aggregates, Preprocessing Before Splitting
+#### How to Prevent It
+* Strict Temporal Splits: For time-series data, always split chronologically so the model only "sees" the past to predict the future.
+* Pipeline Encapsulation: Build preprocessing steps into a pipeline that is "fit" only on the training data and then "transformed" on the test data.
+* Feature Audit: Manually check each feature to ensure it would legitimately be available at the moment a prediction is needed.
+* Cross-Validation Caution: Ensure that any data-dependent preprocessing happens inside each fold of your cross-validation rather than beforehand.
