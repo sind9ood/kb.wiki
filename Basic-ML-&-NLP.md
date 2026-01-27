@@ -9,8 +9,11 @@
 * Regularization: L1 VS L2
 * Try simple models
 * Ensemble (Bagging) VS Boosting
+* Weight decay
+* Early stopping
 * Dropout
 * Label smoothing
+* Data augmentation
 
 ## NLP
 * Word2Vec
