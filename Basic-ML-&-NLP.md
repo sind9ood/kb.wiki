@@ -1,5 +1,5 @@
 ## Data handling
-#### class imbalance
+#### Class imbalance
 * SMOTE, class weighting, or oversampling minority classes. 
 
 #### Cleaning and preprocessing
