@@ -22,8 +22,12 @@
 ## Outliers & Noise
 #### Typical questions
 * How do you detect outliers?
+1. IQR (Interquartile Range) or Z-Score (3)
+2. Isolated cluster or low density region
 * Remove or keep outliers?
 * Difference between noise and outliers?
+1. `incorrect or meaningless data`: smoothing, remove, denoise
+2. `Legitimate but rare`: keep, clip, transform
 #### Good answers
 * Statistical methods (IQR, z-score)
 * Domain knowledge
