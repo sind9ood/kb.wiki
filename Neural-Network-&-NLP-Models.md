@@ -68,6 +68,11 @@ Teacher forcing
 * Encoder-only: Bi-directional attention, MLM, for NLU, `BERT, RoBERTa, ALBERT`
 * Decoder-only: Causal attention, CLM, for NLG, `GPT, LLaMA, Mistral`
 * Encoder-Decoder: Bi-directional/Causal attention, Span corruption, for Seq2Seq, `T5, BART, Original Transformer`
+#### Sparse attention
+* Reduces computational complexity by limiting the number of tokens a query attends to, rather than computing attention for all possible pairs. ignore non-critical tokens—which often make up 95%-99% of attention maps—thereby accelerating long-context processing. 
+* Handle much longer input sequences.
+* Mechanisms: It uses fixed, sliding window, or dynamic sparse masks to determine which tokens are relevant, reducing memory and computation.
+* Implementation: Approaches include local attention (attending to nearby words) combined with global tokens (selected tokens that look at everything), as seen in models like BigBird and Longformer.
 ## Pretraining Objectives
 * Language modeling
 * Masked language modeling (BERT)
