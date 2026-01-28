@@ -45,7 +45,7 @@ Top-P adapts naturally
 * Low T → deterministic, High T → creative / risky
 `Temperature controls entropy; Top-K/P control support size.`
 
-## How to avoid hallucinations
+## Hallucination Mitigation
 #### Retrieval-Augmented Generation (RAG): 
 * Factual Grounding
 * Traceability
