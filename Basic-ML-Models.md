@@ -119,3 +119,9 @@ EM convergence issues
 #### ML Use
 * Noise reduction
 * Visualization
+
+## Choosing the Right Model (Interview Scenario)
+* Small data + interpretability → Linear / Logistic
+* Tabular data → GBDT
+* High-dimensional sparse → Linear / SVM
+* Clustering / exploration → K-means / GMM
