@@ -58,7 +58,12 @@ Why RNNs struggle with long sequences
 Teacher forcing
 ## Transformer Architecture
 #### Self-attention
+* Query (Q), Key (K), and Value (V): Each input embedding is projected into three distinct vectors—Query, Key, and Value—using learned weight matrices.
+* Attention Score Calculation (Q \(\times \) K): A query from one token is multiplied by the keys of all tokens to determine the focus, or "attention," it should pay to them.
+* Scaling and Softmax: Scores are scaled to stabilize gradients and passed through a softmax function to generate attention weights (probabilities summing to 1).
+* Weighted Sum of Values: The original value vectors are multiplied by the attention weights to produce the new, context-aware representation for each token. 
 #### Multi-head attention
+simultaneously focus on multiple aspects of input data—such as syntax, semantics, and context—across
 #### Positional encoding
 * Absolute Positional Encoding: These use sine and cosine functions of different frequencies.
 * Relative Positional Encoding (RPE): modifies the attention mechanism directly by adding a bias term based on the relative distance $i - j between two tokens
