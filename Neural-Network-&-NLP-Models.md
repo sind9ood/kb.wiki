@@ -1,0 +1,105 @@
+# Neural Networks
+
+## Fundamentals & Architecture
+Why do we need non-linear activation functions?
+Universal approximation theorem (intuition)
+Shallow vs deep networks
+Fully connected vs convolutional vs recurrent layers
+## Activations
+ReLU vs Leaky ReLU vs GELU
+Sigmoid vs softmax
+When activations saturate
+Dead ReLU problem
+## Training & Optimization
+Gradient descent variants (SGD, Adam)
+Backpropagation intuition
+Vanishing vs exploding gradients
+Learning rate scheduling
+Gradient clipping
+## Regularization & Generalization
+## Normalization
+Batch normalization
+Layer normalization
+Why normalization stabilizes training
+BatchNorm vs LayerNorm (important for Transformers)
+## Loss Functions
+MSE vs MAE
+Cross-entropy
+Hinge loss
+Label smoothing
+## Representation Learning
+Embeddings
+Latent space interpretation
+Feature learning vs manual features
+## Scaling & Practical Issues
+Overfitting vs underfitting
+Parameter initialization
+Mixed precision training
+Model capacity vs data size
+
+# NLP Models
+## Classical NLP Models
+Bag-of-Words
+n-grams
+TF-IDF
+Naive Bayes for text
+Linear classifiers for NLP
+## Word Representations
+One-hot encoding
+Word2Vec (CBOW vs Skip-gram)
+GloVe
+FastText
+Limitations (polysemy, OOV)
+## Sequence Models
+RNNs
+LSTM
+GRU
+Why RNNs struggle with long sequences
+Teacher forcing
+## Transformer Architecture
+* Self-attention
+* Multi-head attention
+* Positional encoding
+* Attention complexity O(n²)
+* Encoder vs decoder vs decoder-only
+## Pretraining Objectives
+* Language modeling
+* Masked language modeling (BERT)
+* Causal language modeling (GPT): predict the next token based solely on preceding tokens. They utilize causal masking to restrict attention to left-side context, ensuring the model does not "see" future tokens during training. This architecture enables coherent text generation and, despite being decoder-only, can be applied to tasks like text generation and analysis
+* Span corruption (T5)
+## Fine-tuning & Adaptation
+* Full fine-tuning
+* Parameter-efficient tuning (LoRA, adapters)
+* Prompt tuning
+* Instruction tuning
+
+## NLP Tasks
+* Text classification
+* Named Entity Recognition
+* Question answering
+* Machine translation
+* Summarization
+* Retrieval / semantic search
+
+## NLP Evaluation
+* BLEU, ROUGE
+* Perplexity
+* Accuracy / F1
+* Human evaluation limitations
+
+## Failure Modes (Very Interview-Relevant)
+### Hallucination
+#### Main category
+* Intrinsic (Fact-Conflicting): The model generates information that contradicts its training data or real-world facts.
+* Extrinsic (Faithfulness/Context-Conflicting): The model generates information that is unsupported by or contradicts the prompt or provided source document. 
+#### Types
+* Fabrication
+* Context/Dialogue Errors: Mixing up entities, names, or relationships mentioned earlier in the conversation.
+* Logical/Reasoning Errors: Producing, for example, code that is syntactically correct but functionally useless.
+* Temporal Disorientation: Placing historical events in the wrong time period.
+* Overclaiming: Making extreme or unsupported assertions.
+* Nonsensical/Irrelevant Output: Generating text that has no coherence or relevance to the input. 
+### Exposure bias
+### Bias amplification
+### Domain shift
+### Catastrophic forgetting
