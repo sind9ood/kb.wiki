@@ -13,7 +13,7 @@
 ## Content assembly & Prompt engineering
 * Source ordering, Citation tagging, Grounding instructions
 
-## The RAG Triad = Retrieval · Augmentation · Generation
+## The RAG Triad
 ### Retrieval — “Did we fetch the right information?”
 #### What
 Finding the most relevant documents from a knowledge base for a query.
