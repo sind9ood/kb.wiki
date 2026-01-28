@@ -100,6 +100,7 @@ Teacher forcing
 * Overclaiming: Making extreme or unsupported assertions.
 * Nonsensical/Irrelevant Output: Generating text that has no coherence or relevance to the input. 
 ### Exposure bias
+performance degradation caused by a mismatch between training and inference
 ### Bias amplification
 ### Domain shift
 ### Catastrophic forgetting
