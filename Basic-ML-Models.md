@@ -53,6 +53,9 @@ No scaling required
 #### Weaknesses
 * High variance
 * Overfitting
+
+***
+
 ### Random Forest
 #### Idea
 * Ensemble of trees
@@ -61,6 +64,9 @@ No scaling required
 Averaging reduces variance.
 #### Interview Tip
 Great baseline for tabular data
+
+***
+
 ### Gradient Boosted Trees (XGBoost, LightGBM)
 #### Idea
 * Sequentially correct errors
