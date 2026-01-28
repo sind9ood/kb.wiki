@@ -1,6 +1,6 @@
 ## Linear Regression
 #### Definition
-* Predicts a continuous target using a linear combination of features.
+Predicts a continuous target using a linear combination of features.
 𝑦^=𝑤𝑇𝑥+𝑏
 #### Loss & Optimization
 * Loss: Mean Squared Error (MSE)
@@ -18,7 +18,7 @@
 * Sensitive to outliers
 * Cannot model nonlinear patterns
 #### Follow-up Questions
-* Q: Why MSE?: Gaussian noise assumption.
+Q: Why MSE?: Gaussian noise assumption.
 
 ## Logistic Regression
 #### Definition
@@ -36,3 +36,38 @@ Logistic regression is a linear classifier in feature space, not probability spa
 * Sensitive to feature scaling
 #### Trap Question
 Q: Why not use MSE? Poor gradients, wrong noise model.
+
+## Tree-Based Models
+### Decision Trees
+#### Definition
+Recursive feature splitting
+Nonlinear boundaries
+#### Split Criteria
+Gini impurity
+Entropy (information gain)
+MSE (regression)
+#### Strengths
+Interpretable
+Handles mixed feature types
+No scaling required
+#### Weaknesses
+* High variance
+* Overfitting
+### Random Forest
+#### Idea
+* Ensemble of trees
+* Bagging + feature randomness
+#### Why it works
+Averaging reduces variance.
+#### Interview Tip
+Great baseline for tabular data
+### Gradient Boosted Trees (XGBoost, LightGBM)
+#### Idea
+* Sequentially correct errors
+* Focus on hard examples
+#### Strengths
+* State-of-the-art on tabular data
+* Handles missing values
+* #### Weaknesses
+* Sensitive hyperparameters
+* Less interpretable
