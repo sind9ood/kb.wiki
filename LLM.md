@@ -45,7 +45,15 @@ Top-P adapts naturally
 * Low T → deterministic, High T → creative / risky
 `Temperature controls entropy; Top-K/P control support size.`
 
-## Hallucination Mitigation
+## LLM Limitations
+* Hallucinations
+* Bias from training data
+* Lack of true reasoning / grounding
+* High compute cost
+### Alignment
+* Model behavior matches human intent and values
+* Achieved via instruction tuning + RLHF
+### Hallucination Mitigation
 #### Retrieval-Augmented Generation (RAG): 
 * Factual Grounding
 * Traceability
