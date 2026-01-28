@@ -65,6 +65,9 @@ Teacher forcing
 * Rotary Positional Embeddings (RoPE): applies a rotation to the token embeddings in a complex space. The amount of rotation depends on the position of the token
 #### Attention complexity O(n²)
 #### Encoder vs decoder vs decoder-only
+* Encoder-only: Bi-directional attention, MLM, for NLU, `BERT, RoBERTa, ALBERT`
+* Decoder-only: Causal attention, CLM, for NLG, `GPT, LLaMA, Mistral`
+* Encoder-Decoder: Bi-directional/Causal attention, Span corruption, for Seq2Seq, `T5, BART, Original Transformer`
 ## Pretraining Objectives
 * Language modeling
 * Masked language modeling (BERT)
