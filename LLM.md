@@ -1,41 +1,75 @@
 ## Model & Training Basics (must-know before touching fine-tuning)
+#### Key Questions
+* How are LLMs trained?
+* Pretraining vs fine-tuning?
+* What is instruction tuning?
+* How does RLHF work?
+#### Strong Answers
+* Pretraining uses self-supervised learning on raw text with next-token prediction.
+* Fine-tuning adapts the pretrained model to specific tasks or domains.
+* Instruction tuning trains models on (instruction, response) pairs so the model:
+> 1. Follows human intent
+> 2. Generalizes better to unseen tasks
+#### RLHF (Reinforcement Learning from Human Feedback) pipeline:
+* Supervised fine-tuning (SFT)
+* Train a reward model from human preferences
+* Optimize the policy using PPO
+> 1. Reward model provides scalar reward
+> 2. Value function estimates expected reward
+> 3. Policy updated via advantage estimation
 
-#### Transformer architecture (self-attention, KV cache)
-#### Tokenization
-* BPE, WordPiece, SentencePiece
-* Token length vs cost vs latency
-#### Loss functions
-* Cross-entropy
-* Label smoothing
-#### Optimization
-* Adam / AdamW
-* Learning rate schedules (cosine, linear warmup)
-#### Overfitting & generalization
-#### Gradient descent mechanics
+## LLM Decoding Strategies
+#### Greedy decoding
+* Picks highest-probability token each step
+* Fast but repetitive
+#### Beam Search
+* Keep top B sequences (beams)
+* Expand all beams at each step
+* Choose the highest-probability full sequence
+#### Top-K Sampling
+Keep only the K most probable tokens
+#### Top-P Sampling
+* Sort tokens by probability
+* Take the smallest set whose cumulative probability ≥ p
+* Sample from that dynamic set
+#### Why Beam Search is bad for chat
+Optimizes likelihood → generic phrases
+Repetition loop (“I’m sorry, I’m sorry…”)
+No exploration
+#### Why Top-P beats Top-K in practice
+Language distributions are heavy-tailed
+Confidence varies by context
+Top-P adapts naturally
+#### Temperature
+* Temperature rescales probabilities before Top-K / Top-P
+* Low T → deterministic, High T → creative / risky
+`Temperature controls entropy; Top-K/P control support size.`
+
+## How to avoid hallucinations
+#### Retrieval-Augmented Generation (RAG): 
+* Factual Grounding
+* Traceability
+#### Advanced Prompt Engineering
+* Instructional Constraints
+* Chain-of-Thought (CoT)
+* Few-Shot Prompting
+#### Training and Fine-Tuning
+* RLHF 
+* Domain-Specific Fine-Tuning
+#### Generation-Time Controls
+* Temperature Adjustment
+* Confidence Scoring
+#### Post-Processing and Verification
+* Self-Correction (Generator-Critic)
+* External Tool Use
 
 ## LLM Fine-Tuning Methods (core knowledge)
-
 #### Parameter-Efficient Fine-Tuning (PEFT)
 * LoRA / QLoRA
 * AdaLoRA
 * Prefix tuning
 * Prompt tuning
 * IA³
-
-## Training Frameworks & Libraries
-#### Core Libraries
-* Hugging Face
-* transformers
-* datasets
-* accelerate
-* trl (RLHF / DPO)
-* DeepSpeed
-* Megatron-LM
-
-#### Distributed Training
-* DDP (torch.distributed)
-* FSDP (Fully Sharded Data Parallel)
-* ZeRO-1 / 2 / 3
 
 ## Data Engineering for Fine-Tuning (hugely underestimated)
 #### Data Collection & Curation
@@ -80,41 +114,12 @@
 * Activation recomputation
 * Mixed precision: FP16, BF16
 * Quantized training (4-bit, 8-bit)
-
 #### Compute Optimization
 * FlashAttention
 * xFormers
 * Fused optimizers
 * CUDA graph capture
 
-Libraries:
-`flash-attn`
-`xformers`
-`NVIDIA Apex`
-
-## LLM Decoding Strategies
-#### Top-K Sampling
-Keep only the K most probable tokens
-#### Top-P Sampling
-* Sort tokens by probability
-* Take the smallest set whose cumulative probability ≥ p
-* Sample from that dynamic set
-#### Beam Search
-* Keep top B sequences (beams)
-* Expand all beams at each step
-* Choose the highest-probability full sequence
-#### Why Beam Search is bad for chat
-Optimizes likelihood → generic phrases
-Repetition loop (“I’m sorry, I’m sorry…”)
-No exploration
-#### Why Top-P beats Top-K in practice
-Language distributions are heavy-tailed
-Confidence varies by context
-Top-P adapts naturally
-#### Temperature
-* Temperature rescales probabilities before Top-K / Top-P
-* Low T → deterministic, High T → creative / risky
-`Temperature controls entropy; Top-K/P control support size.`
 ## Evaluation & Debugging
 #### Automatic Evaluation
 * Perplexity
@@ -126,29 +131,9 @@ Top-P adapts naturally
 * Regression tests
 * Golden datasets
 
-Tools:
-`lm-eval-harness`
-`OpenAI Evals-style frameworks`
-`Custom eval pipelines`
-
-## Experiment Tracking & Reproducibility
-#### Tracking
-* Weights & Biases
-* MLflow
-* TensorBoard
-#### Reproducibility
-* Seed control
-* Dataset versioning
-* Model card documentation
-
-## Deployment & Inference Optimization (post-training)
-#### Model Serving
-* vLLM
-* TGI (Text Generation Inference)
-* Triton Inference Server
-
 #### Inference Optimization
 * KV cache optimization
+* Prefix caching
 * Speculative decoding
 * Continuous batching
 * Quantized inference (AWQ, GPTQ)
