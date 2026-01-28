@@ -53,9 +53,7 @@ No scaling required
 #### Weaknesses
 * High variance
 * Overfitting
-
 ***
-
 ### Random Forest
 #### Idea
 * Ensemble of trees
@@ -64,9 +62,7 @@ No scaling required
 Averaging reduces variance.
 #### Interview Tip
 Great baseline for tabular data
-
 ***
-
 ### Gradient Boosted Trees (XGBoost, LightGBM)
 #### Idea
 * Sequentially correct errors
@@ -74,6 +70,22 @@ Great baseline for tabular data
 #### Strengths
 * State-of-the-art on tabular data
 * Handles missing values
-* #### Weaknesses
+#### Weaknesses
 * Sensitive hyperparameters
 * Less interpretable
+
+## Support Vector Machines (SVM)
+#### Objective 
+min 1/2 * ∣∣𝑤∣∣2 + 𝐶∑𝜉𝑖
+#### Kernels
+Linear
+Polynomial
+RBF
+#### Strengths
+Works well in high dimensions
+Robust to overfitting
+#### Weaknesses
+Hard to scale
+Kernel choice critical
+#### Interview Insight
+SVM optimizes margin, not accuracy.
