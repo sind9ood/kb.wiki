@@ -33,7 +33,14 @@ Learning rate schedules, Warmup, Cosine decay, Adaptive LR (Adam)
 * Vanishing Gradients: Sigmoid / tanh, Deep networks
 * Exploding Gradients: RNNs, Long sequences
 * Fixes: ReLU, Gradient clipping, Initialization, Normalization
-## Overfitting
+#### Initialization
+The neural network initialization symmetry problem occurs when all weights in a layer are initialized to the same value (e.g., zero or a constant), causing neurons to behave identically during forward and backward passes. This makes hidden units redundant, limiting the network to acting as a single, simple linear model. 
+* Key Aspects of the Symmetry Problem
+Identical Calculations: Neurons compute the same output, and gradients for all weights are identical.
+Failed Learning: Since updates are identical, neurons cannot specialize or learn diverse features.
+Redundancy: Multiple neurons effectively act as only one neuron. 
+Solutions to Break Symmetry: Random Initialization, Xavier/Glorot Initialization, He Initialization
+## Overfitting 
 * Regularization: L1 VS L2
 * Try simple models
 * Ensemble (Bagging) VS Boosting
