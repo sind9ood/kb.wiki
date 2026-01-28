@@ -57,11 +57,14 @@ GRU
 Why RNNs struggle with long sequences
 Teacher forcing
 ## Transformer Architecture
-* Self-attention
-* Multi-head attention
-* Positional encoding
-* Attention complexity O(n²)
-* Encoder vs decoder vs decoder-only
+#### Self-attention
+#### Multi-head attention
+#### Positional encoding
+* Absolute Positional Encoding: These use sine and cosine functions of different frequencies.
+* Relative Positional Encoding (RPE): modifies the attention mechanism directly by adding a bias term based on the relative distance $i - j between two tokens
+* Rotary Positional Embeddings (RoPE): applies a rotation to the token embeddings in a complex space. The amount of rotation depends on the position of the token
+#### Attention complexity O(n²)
+#### Encoder vs decoder vs decoder-only
 ## Pretraining Objectives
 * Language modeling
 * Masked language modeling (BERT)
@@ -70,7 +73,7 @@ Teacher forcing
 ## Fine-tuning & Adaptation
 * Full fine-tuning
 * Parameter-efficient tuning (LoRA, adapters)
-* Prompt tuning
+* Prompt tuning: adapts large language models (LLMs) for specific tasks efficiently by learning small, task-specific "soft prompts" (learnable vectors) added to the input, while keeping the massive core model frozen
 * Instruction tuning
 
 ## NLP Tasks
@@ -82,7 +85,9 @@ Teacher forcing
 * Retrieval / semantic search
 
 ## NLP Evaluation
-* BLEU, ROUGE
+#### BLEU, ROUGE
+* BLEU (Precision-Focused): Primarily evaluates machine translation, assessing how closely the output matches a human translation. It uses n-gram overlap and a "brevity penalty" to prevent overly short, high-precision outputs.
+* ROUGE (Recall-Focused): Primarily used for summarization to check if all necessary information from the reference text is captured. Common types include ROUGE-N (n-gram overlap) and ROUGE-L (longest common subsequence).
 * Perplexity
 * Accuracy / F1
 * Human evaluation limitations
