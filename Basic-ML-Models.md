@@ -78,9 +78,7 @@ Great baseline for tabular data
 #### Objective 
 min 1/2 * ∣∣𝑤∣∣2 + 𝐶∑𝜉𝑖
 #### Kernels
-Linear
-Polynomial
-RBF
+Linear, Polynomial, RBF
 #### Strengths
 Works well in high dimensions
 Robust to overfitting
