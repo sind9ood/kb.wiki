@@ -84,16 +84,6 @@ Top-P adapts naturally
 * Curriculum learning
 * Mixing ratios (domain balancing)
 
-## Instruction Tuning & Alignment
-#### Instruction Fine-Tuning (SFT)
-* Alpaca-style
-* FLAN-style
-* Multi-task instruction tuning
-🔹 Preference & Alignment Methods
-* RLHF: Reward model, PPO
-* DPO (Direct Preference Optimization)
-* ORPO / IPO (lighter alternatives)
-
 ## Hyperparameter Optimization (where performance is won/lost)
 #### Key Hyperparameters
 * Learning rate (most critical)
