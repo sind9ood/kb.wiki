@@ -103,6 +103,14 @@ Keep only the K most probable tokens
 * Keep top B sequences (beams)
 * Expand all beams at each step
 * Choose the highest-probability full sequence
+#### Why Beam Search is bad for chat
+Optimizes likelihood → generic phrases
+Repetition loop (“I’m sorry, I’m sorry…”)
+No exploration
+#### Why Top-P beats Top-K in practice
+Language distributions are heavy-tailed
+Confidence varies by context
+Top-P adapts naturally
 ## Evaluation & Debugging
 #### Automatic Evaluation
 * Perplexity
