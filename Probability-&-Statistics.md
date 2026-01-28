@@ -51,7 +51,7 @@ Find parameter θ that maximizes the probability of data
 > Regularization reduces variance
 
 ## Hypothesis Testing
-#### P-value: likelihood of observing your data (or something more extreme) if the [null hypothesis] is true
+#### P-value: likelihood of observing your data (or something more extreme) if the null hypothesis is true
 #### Type I (False positive) vs Type II error (False negative).
 #### When do you use t-test vs z-test?
 * z-test: known variance, large n
