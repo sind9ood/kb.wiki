@@ -40,22 +40,40 @@ Identical Calculations: Neurons compute the same output, and gradients for all w
 Failed Learning: Since updates are identical, neurons cannot specialize or learn diverse features.
 Redundancy: Multiple neurons effectively act as only one neuron. 
 Solutions to Break Symmetry: Random Initialization, Xavier/Glorot Initialization, He Initialization
-## Overfitting 
-* Regularization: L1 VS L2
+## Bias–Variance & Generalization
+#### Bias–Variance Tradeoff
+tension between underfitting and overfitting when learning from finite data.
+`E[(y−f^(x))2]=Bias2+Variance+Irreducible Noise`
+* Bias: Error from simplifying (wrong) assumptions
+* Variance: Error from sensitivity to training data
+#### Reduce Varaiance, Overfitting 
+* More data, data augmentation
 * Try simple models
-* Ensemble (Bagging) VS Boosting
-* Weight decay
+* Regularization: L1 VS L2, Weight decay (encourage flat minima)
+`Regularization is equivalent to placing a prior over parameters.`
+* Ensemble: Bagging, Random Forest, Model averaging
+`Dropout ≈ ensemble of subnetworks`
 * Early stopping
-* Dropout
+* Feature selection
 * Label smoothing
-* Data augmentation
-
-## NLP
-* Word2Vec
-* LSTM
-* Transformer
-* BERT
 
 ## Hyperparameter Tuning
-* Grid Search: Bayesian Optimization
-
+#### hyper-parameters in common models
+* Linear / Logistic: regularization strength (λ)
+* Tree: max depth, min samples per leaf
+* Neural nets: learning rate, batch size, dropout, architecture depth
+* SVM: C, kernel, γ
+* KNN: number of neighbors
+#### Search Strategies
+* Grid Search vs Random Search: Grid search exhaustively searches combinations, but random search is often more efficient in high-dimensional spaces because only a few hyper-parameters usually matter.
+* Bayesian Optimization: builds a surrogate model (e.g., Gaussian Process or TPE) of performance vs hyper-parameters and chooses the next configuration using an acquisition function
+`acquisition function: Balances exploration vs exploitation, Examples: Expected Improvement, UCB`
+#### Practical Tuning Questions
+* How do you choose regularization strength
+> 1. Cross-validation
+> 2. Bias-variance tradeoff
+> 3. Stronger regularization for small data
+* How do you tune batch size? 
+> 1. Larger batch → stable gradients, less noise, 
+> 2. Smaller batch → better generalization
+* Useful strategies in tuning: Cross-validation, Early stopping
