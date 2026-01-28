@@ -111,6 +111,10 @@ No exploration
 Language distributions are heavy-tailed
 Confidence varies by context
 Top-P adapts naturally
+#### Temperature
+* Temperature rescales probabilities before Top-K / Top-P
+* Low T → deterministic, High T → creative / risky
+`Temperature controls entropy; Top-K/P control support size.`
 ## Evaluation & Debugging
 #### Automatic Evaluation
 * Perplexity
