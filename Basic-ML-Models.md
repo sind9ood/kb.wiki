@@ -87,3 +87,35 @@ Hard to scale
 Kernel choice critical
 #### Interview Insight
 SVM optimizes margin, not accuracy.
+
+## K-Means Clustering
+#### Objective
+Minimize within-cluster variance: ∑∣∣𝑥𝑖−𝜇𝑐𝑖∣∣2
+#### Assumptions
+* Spherical clusters
+* Similar size
+#### Weaknesses
+* Sensitive to k
+* Sensitive to outliers
+#### Interview Follow-up
+Q: How choose k?
+* Elbow method
+* Silhouette score
+
+## Gaussian Mixture Models (GMM)
+#### Idea
+* Soft clustering
+* Probabilistic
+#### Strengths
+* Elliptical clusters
+* Uncertainty modeling
+#### Weaknesses
+EM convergence issues
+
+## PCA (Dimensionality Reduction)
+#### Goal
+* Maximize variance
+* Orthogonal components
+#### ML Use
+* Noise reduction
+* Visualization
