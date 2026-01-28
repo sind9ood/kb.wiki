@@ -1,4 +1,4 @@
-## 1. Model & Training Basics (must-know before touching fine-tuning)
+## Model & Training Basics (must-know before touching fine-tuning)
 
 #### Transformer architecture (self-attention, KV cache)
 #### Tokenization
@@ -13,7 +13,7 @@
 #### Overfitting & generalization
 #### Gradient descent mechanics
 
-## 2. LLM Fine-Tuning Methods (core knowledge)
+## LLM Fine-Tuning Methods (core knowledge)
 
 #### Parameter-Efficient Fine-Tuning (PEFT)
 * LoRA / QLoRA
@@ -22,7 +22,7 @@
 * Prompt tuning
 * IA³
 
-## 3. Training Frameworks & Libraries
+## Training Frameworks & Libraries
 #### Core Libraries
 * Hugging Face
 * transformers
@@ -37,7 +37,7 @@
 * FSDP (Fully Sharded Data Parallel)
 * ZeRO-1 / 2 / 3
 
-## 4. Data Engineering for Fine-Tuning (hugely underestimated)
+## Data Engineering for Fine-Tuning (hugely underestimated)
 #### Data Collection & Curation
 * Instruction datasets
 * Chat formatting (system / user / assistant roles)
@@ -50,7 +50,7 @@
 * Curriculum learning
 * Mixing ratios (domain balancing)
 
-## 5. Instruction Tuning & Alignment
+## Instruction Tuning & Alignment
 #### Instruction Fine-Tuning (SFT)
 * Alpaca-style
 * FLAN-style
@@ -60,7 +60,7 @@
 * DPO (Direct Preference Optimization)
 * ORPO / IPO (lighter alternatives)
 
-## 6. Hyperparameter Optimization (where performance is won/lost)
+## Hyperparameter Optimization (where performance is won/lost)
 #### Key Hyperparameters
 * Learning rate (most critical)
 * Batch size / gradient accumulation
@@ -74,7 +74,7 @@
 * Ray Tune
 * Weights & Biases Sweeps
 
-## 7. Compute & Memory Optimization (VERY important)
+## Compute & Memory Optimization (VERY important)
 #### Memory Optimization
 * Gradient checkpointing
 * Activation recomputation
@@ -92,7 +92,18 @@ Libraries:
 `xformers`
 `NVIDIA Apex`
 
-## 8. Evaluation & Debugging
+## LLM Decoding Strategies
+#### Top-K Sampling
+Keep only the K most probable tokens
+#### Top-P Sampling
+* Sort tokens by probability
+* Take the smallest set whose cumulative probability ≥ p
+* Sample from that dynamic set
+#### Beam Search
+* Keep top B sequences (beams)
+* Expand all beams at each step
+* Choose the highest-probability full sequence
+## Evaluation & Debugging
 #### Automatic Evaluation
 * Perplexity
 * BLEU / ROUGE (limited usefulness)
@@ -108,7 +119,7 @@ Tools:
 `OpenAI Evals-style frameworks`
 `Custom eval pipelines`
 
-## 9. Experiment Tracking & Reproducibility
+## Experiment Tracking & Reproducibility
 #### Tracking
 * Weights & Biases
 * MLflow
@@ -118,7 +129,7 @@ Tools:
 * Dataset versioning
 * Model card documentation
 
-## 10. Deployment & Inference Optimization (post-training)
+## Deployment & Inference Optimization (post-training)
 #### Model Serving
 * vLLM
 * TGI (Text Generation Inference)
@@ -130,7 +141,7 @@ Tools:
 * Continuous batching
 * Quantized inference (AWQ, GPTQ)
 
-## 11. Advanced / Research-Level Topics (optional but powerful)
+## Advanced / Research-Level Topics (optional but powerful)
 * Mixture of Experts (MoE)
 * Continual fine-tuning & catastrophic forgetting
 * Multi-adapter routing
