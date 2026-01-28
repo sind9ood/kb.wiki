@@ -67,8 +67,8 @@ Top-P adapts naturally
 #### Parameter-Efficient Fine-Tuning (PEFT)
 * LoRA / QLoRA
 * AdaLoRA
-* Prefix tuning
-* Prompt tuning
+* Prefix tuning: adds trainable tokens to the input embedding
+* Prompt tuning: trainable parameters (soft vectors) to each layer's input
 * IA³
 
 ## Data Engineering for Fine-Tuning (hugely underestimated)
