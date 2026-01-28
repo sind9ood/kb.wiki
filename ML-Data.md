@@ -43,3 +43,10 @@
 * Pipeline Encapsulation: Build preprocessing steps into a pipeline that is "fit" only on the training data and then "transformed" on the test data.
 * Feature Audit: Manually check each feature to ensure it would legitimately be available at the moment a prediction is needed.
 * Cross-Validation Caution: Ensure that any data-dependent preprocessing happens inside each fold of your cross-validation rather than beforehand.
+
+## Extra
+#### Why does more data help
+. Better Representation of Reality
+. Generalization vs. Overfitting
+. Handling "Edge Cases" and Rare Events
+. Enabling complex models
