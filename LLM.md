@@ -63,7 +63,7 @@ Top-P adapts naturally
 * Self-Correction (Generator-Critic)
 * External Tool Use
 
-## LLM Fine-Tuning Methods (core knowledge)
+## LLM Fine-Tuning Methods
 #### Parameter-Efficient Fine-Tuning (PEFT)
 * LoRA / QLoRA
 * AdaLoRA
@@ -71,7 +71,7 @@ Top-P adapts naturally
 * Prompt tuning: trainable parameters (soft vectors) to each layer's input
 * IA³
 
-## Data Engineering for Fine-Tuning (hugely underestimated)
+## Data Engineering for Fine-Tuning
 #### Data Collection & Curation
 * Instruction datasets
 * Chat formatting (system / user / assistant roles)
@@ -93,12 +93,7 @@ Top-P adapts naturally
 * Warmup steps
 * Sequence length
 
-#### HPO Tools
-* Optuna
-* Ray Tune
-* Weights & Biases Sweeps
-
-## Compute & Memory Optimization (VERY important)
+## Compute & Memory Optimization
 #### Memory Optimization
 * Gradient checkpointing
 * Activation recomputation
