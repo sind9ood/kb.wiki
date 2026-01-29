@@ -168,6 +168,28 @@ High accuracy can be achieved by predicting majority class only
 * Group-wise metrics: calculate statistical measures of fairness to determine if outcomes differ significantly between protected groups
 * Distribution comparison
 
+## Multi-source Data Integration & Consistency
+### How do you join data with different update frequencies?
+Always join data as of a specific point in time, not “latest”
+#### Common Strategies
+* As-of (temporal) joins: Join each record to the most recent available version of another table before a timestamp.
+* Windowed aggregation: Instead of raw joins, compute features over fixed time windows
+* Snapshotting: Create periodic snapshots of slowly changing data
+### How do you handle missing joins?
+#### Why missing joins happen
+* New users/items (cold start)
+* Late-arriving data
+* Partial ingestion failures
+* Optional relationships
+#### Common Strategies
+* Explicit default values
+* Missingness indicators
+* Snapshotting: Model-aware handling
+### How do you ensure consistency across sources?
+* Schema consistency
+* Temporal consistency
+* Feature consistency
+* Entity consistency
 ## Pipeline Orchestration & Scheduling
 #### How do you orchestrate ML ETL pipelines?
 * Airflow / Dagster / Prefect
