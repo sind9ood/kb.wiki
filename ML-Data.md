@@ -153,7 +153,10 @@ High accuracy can be achieved by predicting majority class only
 * Different transformations
 * Different data sources
 * Latency-driven feature drop
-
+#### How does a feature store prevent training-serving skew?
+* Shared feature definitions
+* Same transformation logic
+* Versioned features
 ## Data Bias, Fairness & Ethics
 #### What kinds of bias exist in data?
 * Sampling bias
@@ -164,3 +167,19 @@ High accuracy can be achieved by predicting majority class only
 * Slice analysis: breaking down a dataset into smaller, specific subsets (slices) based on categorical features (e.g., gender, race, age, location) to evaluate model performance, such as accuracy or error rates, within each slice
 * Group-wise metrics: calculate statistical measures of fairness to determine if outcomes differ significantly between protected groups
 * Distribution comparison
+
+## Pipeline Orchestration & Scheduling
+#### How do you orchestrate ML ETL pipelines?
+* Airflow / Dagster / Prefect
+* Dependency graphs
+* Backfills
+* Retries & idempotency
+#### What is idempotency in data pipelines?
+Running the pipeline multiple times produces the same result
+
+## Streaming & Real-Time ML Pipelines
+#### What challenges exist in streaming ML pipelines?
+Late events
+Exactly-once semantics: Exactly-once guarantees that each event is processed in a way that its effect on the final outcome occurs exactly once, even if the system encounters network failures, retries, or node crashes
+Feature freshness: Feature freshness refers to the time lag between when raw data becomes available and when the processed feature is available for the ML model. In streaming, this is critical—stale features can render a real-time model useless
+Stateful aggregations: Need Checkpointing
