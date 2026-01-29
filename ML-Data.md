@@ -108,6 +108,11 @@
 * Time-based split (non-IID)
 * User-level split
 * Avoid leakage
+#### Why not shuffle time-series data
+* breaks temporal causality
+#### What is stratified sampling?
+* Class imbalance exists
+* Want label distribution preserved
 #### Data leakage
 * when information from outside the training dataset is used to create the model. This typically involves using data that would not actually be available at the time of prediction in a real-world scenario.
 * Examples: Using Future Information, Target Leakage via Aggregates, Preprocessing Before Splitting
