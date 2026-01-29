@@ -43,6 +43,10 @@
 * Missingness as a signal (missing-indicator features)
 #### When is dropping data a bad idea?
 * MAR/MNAR: Missing is related to other/unknown variables
+### Data drift
+* Feature Drift (\(P(X)\) changes): Example: A model trained on home prices before a pandemic faces input data with much higher, or fewer, larger-sized homes afterward
+* Label Drift (\(P(y)\) changes): Example: A loan approval model suddenly starts approving 50% more loans because the applicant pool changed, not necessarily because the risk factors (\(X\)) did.
+* Concept Drift (\(P(y|X)\) changes): The relationship between input features and the target changes, meaning input values now mean something different
 
 ## Exploratory Data Analysis (EDA)
 ### What do you look for during EDA?
