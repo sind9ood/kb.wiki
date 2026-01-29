@@ -160,3 +160,7 @@ High accuracy can be achieved by predicting majority class only
 * Label bias
 * Historical bias
 * Measurement bias
+#### How do you detect bias in data?
+* Slice analysis: breaking down a dataset into smaller, specific subsets (slices) based on categorical features (e.g., gender, race, age, location) to evaluate model performance, such as accuracy or error rates, within each slice
+* Group-wise metrics: calculate statistical measures of fairness to determine if outcomes differ significantly between protected groups
+* Distribution comparison
