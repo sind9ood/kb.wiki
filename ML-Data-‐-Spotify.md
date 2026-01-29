@@ -49,3 +49,38 @@ Learned audio embeddings (e.g., from contrastive learning on audio clips)
 * Timestamp
 * Device
 * Location (coarse)
+
+## Data Preparation & Processing Pipeline
+### Event Logging
+Every interaction logged as an event
+### Sessionization
+#### Group events into listening sessions
+Based on inactivity threshold (e.g., 30 mins)
+#### Enables
+* Sequential modeling
+* Next-track prediction
+* Intent detection
+### Label Construction
+#### Implicit Positive signal
+* Played > 30 sec
+* Replayed
+* Added to playlist
+#### Implicit Negative signal
+* Skipped < 5 sec
+* Explicit “hide song”
+### Prepare Negative Data
+#### Why
+* We observe only positive interactions: play, like, add to playlist
+* We do NOT observe explicit negatives: user never says “I hate this song”
+#### Meaning of negative
+“User had opportunity to engage but didn’t.”
+* Song was recommended but skipped
+* Song appeared in playlist but never played
+* Song not interacted with after long time window
+#### Negative Sampling
+Uniform random sampling
+Exporsure-aware negative sampling
+Popularity-based negative sampling
+Hard negative sampling
+Skip-based negatives
+Time-Aware Negative Sampling
