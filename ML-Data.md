@@ -90,10 +90,26 @@
 * Rolling windows: Aggregate statistics over a fixed-length sliding window.
 * Expanding windows: Use all past data up to time t, instead of a fixed window.
 * Time-aware splits: Hold out by time --> Rolling validation --> Expanding training window
-## Data Leakage
-#### Typical questions
-* What is data leakage? Give examples. How do you prevent it?
-`when information from outside the training dataset is used to create the model. This typically involves using data that would not actually be available at the time of prediction in a real-world scenario.`
+
+## Feature Scaling & Transformation
+#### Why do we scale features?
+* Gradient stability
+* Distance-based models
+* Faster convergence
+#### Standardization vs Normalization?
+* Standardization: mean=0, std=1
+* Normalization: scale to [0,1]
+#### Which models require feature scaling?
+* Require: Linear models, SVM, KNN, Neural Networks
+* Do NOT require: Tree-based models
+## Data Splitting & Sampling
+#### How do you split data into train/val/test?
+* Random split (IID)
+* Time-based split (non-IID)
+* User-level split
+* Avoid leakage
+#### Data leakage
+* when information from outside the training dataset is used to create the model. This typically involves using data that would not actually be available at the time of prediction in a real-world scenario.
 * Examples: Using Future Information, Target Leakage via Aggregates, Preprocessing Before Splitting
 #### How to Prevent It
 * Strict Temporal Splits: For time-series data, always split chronologically so the model only "sees" the past to predict the future.
