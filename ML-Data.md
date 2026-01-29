@@ -132,3 +132,9 @@
 > 1. finds its k-nearest neighbors
 > 2. selects one 
 > 3. creates a new point on the line segment connecting them in the feature space
+#### Why accuracy is a bad metric for imbalanced data?
+High accuracy can be achieved by predicting majority class only
+#### Evaluation metrics
+* F1-Score: The harmonic mean of precision and recall
+* Precision-Recall AUC (AUC-PR)
+* Matthews Correlation Coefficient (MCC): considers all four confusion matrix quadrants, providing a high score only if the prediction performs well on both negative and positive instances
