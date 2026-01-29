@@ -179,7 +179,7 @@ Running the pipeline multiple times produces the same result
 
 ## Streaming & Real-Time ML Pipelines
 #### What challenges exist in streaming ML pipelines?
-Late events
-Exactly-once semantics: Exactly-once guarantees that each event is processed in a way that its effect on the final outcome occurs exactly once, even if the system encounters network failures, retries, or node crashes
-Feature freshness: Feature freshness refers to the time lag between when raw data becomes available and when the processed feature is available for the ML model. In streaming, this is critical—stale features can render a real-time model useless
-Stateful aggregations: Need Checkpointing
+* Late events
+* Exactly-once semantics: Exactly-once guarantees that each event is processed in a way that its effect on the final outcome occurs exactly once, even if the system encounters network failures, retries, or node crashes
+* Feature freshness: Feature freshness refers to the time lag between when raw data becomes available and when the processed feature is available for the ML model. In streaming, this is critical—stale features can render a real-time model useless
+* Stateful aggregations: Need Checkpointing
