@@ -121,3 +121,14 @@
 * Pipeline Encapsulation: Build preprocessing steps into a pipeline that is "fit" only on the training data and then "transformed" on the test data.
 * Feature Audit: Manually check each feature to ensure it would legitimately be available at the moment a prediction is needed.
 * Cross-Validation Caution: Ensure that any data-dependent preprocessing happens inside each fold of your cross-validation rather than beforehand.
+## Imbalanced Data Handling
+#### How do you handle class imbalance?
+* Data-level: oversampling, undersampling, SMOTE
+* Algorithm-level: class weights
+* Evaluation-level: proper metrics
+#### SMOTE (Synthetic Minority Over-sampling Technique)
+* Purpose To balance dataset class distribution, preventing machine learning models from becoming biased toward the majority class.
+* How it Works: For a minority sample, 
+> 1. finds its k-nearest neighbors
+> 2. selects one 
+> 3. creates a new point on the line segment connecting them in the feature space
