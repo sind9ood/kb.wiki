@@ -138,3 +138,25 @@ High accuracy can be achieved by predicting majority class only
 * F1-Score: The harmonic mean of precision and recall
 * Precision-Recall AUC (AUC-PR)
 * Matthews Correlation Coefficient (MCC): considers all four confusion matrix quadrants, providing a high score only if the prediction performs well on both negative and positive instances
+
+## Data Versioning & Reproducibility & Feature Store
+#### Why is reproducibility hard in ML?
+* Data changes
+* Random seeds
+* Non-determinism
+* Pipeline dependency
+#### What is a feature store? Why use it?
+* Consistent offline/online features
+* Reuse
+* Prevent training-serving skew
+#### What is training-serving skew?
+* Different transformations
+* Different data sources
+* Latency-driven feature drop
+
+## Data Bias, Fairness & Ethics
+#### What kinds of bias exist in data?
+* Sampling bias
+* Label bias
+* Historical bias
+* Measurement bias
