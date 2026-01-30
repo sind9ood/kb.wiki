@@ -1,17 +1,3 @@
-# Input
-* Audio
-* Metadata
-* Lyrics
-* Users (Collaborative filtering)
-* Recent session
-* Time, device, location
-
-# Text-based embeddings
-* Lyrics
-* Genre labels
-* Descriptions
-* User tags
-
 # Where LLM is useful
 * Search in natural language
 * Handling playlist	
