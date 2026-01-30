@@ -248,6 +248,10 @@ Especially for LLM outputs:
 * Hallucination rate
 * Unsafe or irrelevant outputs
 * Prompt regressions
+#### LLM failure modes
+* “Playlists feel generic” → too much popularity bias
+* “Doesn’t match prompt” → intent extraction issue
+* “Too repetitive” → diversity constraint failure
 ### Feedback Loops
 * Use user skips & likes to:
   * Fine-tune embeddings
