@@ -106,11 +106,11 @@ Used to:
 
 ## 5. Ranking Models
 ### Primary Ranking (Non-LLM)
-#### Models:
+#### Models
 * GBDT (XGBoost / LightGBM)
 * Deep ranking models
 * Two-tower + cross-encoder hybrids
-#### Features:
+#### Features
 * User-song affinity
 * Recent listening similarity
 * Song freshness
