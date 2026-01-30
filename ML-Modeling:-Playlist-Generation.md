@@ -121,7 +121,7 @@ Used to:
 * Filter candidates
 * Adjust ranking weights
 
-## 5. Ranking Models
+## Ranking Models
 ### Primary Ranking (Non-LLM)
 #### Models
 * GBDT (XGBoost / LightGBM)
@@ -158,12 +158,21 @@ Apply **only to top N (e.g. 50)**
 * Reasoning trace (optional)
 > ⚠️ Use carefully due to latency & cost
 
+## Sequential & Session-Based Modeling
+“How do you use listening sequences?”
+#### Expected topics
+* Markov chains (baseline)
+* RNN / LSTM / Transformer
+* Short-term vs long-term user embeddings
+* Session windows vs full history
+#### Follow-ups
+* How do you split time-series data?
+* How do you avoid leakage?
+* How do you handle repeat listening?
 
+## Evaluation Strategy
 
-
-## 7. Evaluation Strategy
-
-### 7.1 Offline Evaluation
+### Offline Evaluation
 
 Classic metrics:
 
