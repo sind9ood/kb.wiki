@@ -41,55 +41,9 @@ You usually need **multiple recommenders**, not one:
 * You want **natural language interaction** (“songs for a rainy night after a breakup”)
 * You want **semantic reasoning across metadata, lyrics, and user text**
 
+## Data Foundation (SKIP)
 
-## 2. Data Foundation
-### 2.1 Data Sources
-#### (A) User Interaction Data (core)
-
-* Plays, skips, likes, saves
-* Dwell time
-* Playlist additions
-* Search queries
-* Context: time, device, location (coarse)
-
-➡️ Used for **collaborative filtering, ranking, evaluation**
-
-#### (B) Song Content Data
-
-* Metadata: genre, artist, year, language
-* Audio features: tempo, key, energy (from DSP models)
-* Lyrics (raw text)
-* Mood / tags (human or auto-labeled)
-
-➡️ Crucial for **cold start + LLM embeddings**
-
-#### (C) Textual / Semantic Data (LLM-friendly)
-
-* Lyrics
-* Editorial descriptions
-* User-generated playlist titles
-* Search queries
-* Reviews / comments (if available)
-
-➡️ This is where **LLMs unlock new value**
-
-### 2.2 Data Modeling
-
-Core entities:
-
-* **User**
-* **Song**
-* **Artist**
-* **Playlist**
-* **Interaction (user × song × time)**
-
-Store:
-
-* Event data → log store (Kafka, Kinesis)
-* Features → Feature Store
-* Embeddings → Vector DB
-
-## 3. System Architecture (High Level)
+## System Architecture (High Level)
 
 ```
 User → Intent Layer (LLM)
