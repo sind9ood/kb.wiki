@@ -248,12 +248,8 @@ Especially for LLM outputs:
   * Update ranking weights
   * Improve prompt templates
 
-# Future Enhancements
+## Future Enhancements
 * Multimodal models (audio + text)
 * Personalized prompt tuning
 * Reinforcement learning with human feedback (RLHF)
 * Generative playlists (story-driven listening)
-
-# 11. Resume-Ready Summary (Optional)
-
-> Designed an end-to-end hybrid song recommendation system integrating collaborative filtering, deep ranking models, and LLM-based semantic understanding. Leveraged LLMs for intent parsing, lyric-based embeddings, conversational recommendations, and explainable outputs while maintaining scalable non-LLM ranking for production deployment.
