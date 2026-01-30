@@ -63,7 +63,13 @@ You usually need **multiple recommenders**, not one:
 ## System Architecture (High Level)
 
 ```
-User → Intent Layer (LLM)
+User Prompt
+        ↓
+LLM-based Intent Parser
+        ↓
+Entity Resolver (catalog-aware)
+        ↓
+Constraint Validator
         ↓
 Candidate Generation
    (CF / Content / Retrieval)
