@@ -71,6 +71,8 @@ Entity Resolver (catalog-aware)
         ↓
 Constraint Validator
         ↓
+Query Re-writing & Expansion
+        ↓
 Candidate Generation
    (CF / Content / Retrieval)
         ↓
