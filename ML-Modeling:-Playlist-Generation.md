@@ -229,7 +229,21 @@ Model overfits to short-term noise
 * Geo-conditioned popularity
 * Regional trend models
 * Local playlist mining
-💬 Interview phrase: `“Trend detection is scoped to geography and culture, not just global counts.”`
+#### Interview phrase
+`“Trend detection is scoped to geography and culture, not just global counts.”`
+### Session intent mismatch
+#### Problem
+* Same user ≠ same intent
+  * Gym 🏋️
+  * Focus 💻
+  * Party 🎉
+  * Chill 😌
+#### Fixes
+* Session-level embeddings
+* Context-aware ranking
+* Recent-play weighting
+#### 💬 Interview phrase:
+`“We distinguish long-term taste from short-term session intent.”`
 ## Design Criteria
 ### Bias, Fairness & Business Constraints
 #### Expected Questions
