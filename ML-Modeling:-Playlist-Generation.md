@@ -15,13 +15,6 @@ Typical objectives (pick 1–2 primary):
 * ❤️ Improve **user satisfaction** (likes, saves, low skips)
 * 🔁 Boost **discovery** of long-tail content
 * 🧠 Provide **explainable / conversational** recommendations
-### E2E Design Topics
-#### Basic coverage
-* Problem framing: Home feed? Playlists? Radio? Search? Notifications?
-* User signals (implicit >> explicit)
-* Candidate generation → ranking → post-processing
-* Offline training + online serving
-* Evaluation (offline + online A/B)
 ### Recommendation Scenarios
 You usually need **multiple recommenders**, not one:
 | Scenario          | Example                                    | LLM Role                        |
@@ -31,6 +24,13 @@ You usually need **multiple recommenders**, not one:
 | Search            | “chill Korean indie”                       | Strong                          |
 | Conversational    | “Something like early Coldplay but sadder” | Very strong                     |
 | Playlist creation | “Workout playlist, 30 min”                 | Strong                          |
+### E2E Design Topics
+#### Basic coverage
+* Problem framing: Home feed? Playlists? Radio? Search? Notifications?
+* User signals (implicit >> explicit)
+* Candidate generation → ranking → post-processing
+* Offline training + online serving
+* Evaluation (offline + online A/B)
 #### Follow-ups
 * Cold start (new user / new song)
 * Exploration vs exploitation
