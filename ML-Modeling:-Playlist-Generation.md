@@ -68,6 +68,7 @@ User Prompt
 LLM-based Intent Parser
         ↓
 Entity Resolver (catalog-aware)
+      (RAG)
         ↓
 Constraint Validator
         ↓
