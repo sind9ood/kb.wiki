@@ -244,8 +244,19 @@ Model overfits to short-term noise
 * Recent-play weighting
 #### 💬 Interview phrase:
 `“We distinguish long-term taste from short-term session intent.”`
-## Design Criteria
-### Bias, Fairness & Business Constraints
+### Algorithmic popularity bias & fairness
+#### Problem
+* Rich-get-richer
+* Minority genres get suppressed
+* Platform loses diversity
+#### Fixes
+* Exposure constraints
+* Fairness-aware ranking
+* Catalog coverage metrics
+#### 💬 Interview phrase:
+“We monitor and mitigate feedback loops that amplify popularity bias.”
+
+## Bias, Fairness & Business Constraints
 #### Expected Questions
 “How do you prevent popularity bias?”
 “How do you ensure fair exposure for artists?”
