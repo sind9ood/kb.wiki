@@ -1,4 +1,4 @@
-# Where LLM is useful
+## Where LLM is useful
 #### Search in natural language
 #### Handling playlist	
 * LLM strengths: Narrative flow, Transitions, Theme consistency
@@ -8,7 +8,6 @@
 * Pseudo-playlists, User preference statements, Mood labels
 #### Disambiguation process
 
-# System Design
 ## Problem Scoping & Product Definition
 ### Business Goals (define first, always)
 Typical objectives (pick 1–2 primary):
@@ -23,6 +22,15 @@ Typical objectives (pick 1–2 primary):
 * Candidate generation → ranking → post-processing
 * Offline training + online serving
 * Evaluation (offline + online A/B)
+### Recommendation Scenarios
+You usually need **multiple recommenders**, not one:
+| Scenario          | Example                                    | LLM Role                        |
+| ----------------- | ------------------------------------------ | ------------------------------- |
+| Home feed         | “Recommended for you”                      | Limited (ranking + explanation) |
+| Radio / autoplay  | After a song ends                          | Minimal                         |
+| Search            | “chill Korean indie”                       | Strong                          |
+| Conversational    | “Something like early Coldplay but sadder” | Very strong                     |
+| Playlist creation | “Workout playlist, 30 min”                 | Strong                          |
 #### Follow-ups
 * Cold start (new user / new song)
 * Exploration vs exploitation
@@ -33,19 +41,6 @@ Typical objectives (pick 1–2 primary):
 * You want **natural language interaction** (“songs for a rainy night after a breakup”)
 * You want **semantic reasoning across metadata, lyrics, and user text**
 
-### 1.2 Recommendation Scenarios
-You usually need **multiple recommenders**, not one:
-
-| Scenario          | Example                                    | LLM Role                        |
-| ----------------- | ------------------------------------------ | ------------------------------- |
-| Home feed         | “Recommended for you”                      | Limited (ranking + explanation) |
-| Radio / autoplay  | After a song ends                          | Minimal                         |
-| Search            | “chill Korean indie”                       | Strong                          |
-| Conversational    | “Something like early Coldplay but sadder” | Very strong                     |
-| Playlist creation | “Workout playlist, 30 min”                 | Strong                          |
-
-> **Key insight**: LLM ≠ replacement of collaborative filtering.
-> LLM = **intent understanding, semantic matching, orchestration**.
 
 ## 2. Data Foundation
 ### 2.1 Data Sources
