@@ -158,7 +158,18 @@ Apply **only to top N (e.g. 50)**
 * Reasoning trace (optional)
 > ⚠️ Use carefully due to latency & cost
 
-## Sequential & Session-Based Modeling
+## Design Criteria
+### Cold Start Problems
+“How do you recommend for a new user or a new song?”
+#### Expected answers:
+* Onboarding questions (genres/artists)
+* Popularity priors
+* Content-based (audio embeddings)
+* Transfer learning from similar users/songs
+#### Follow-ups
+* How fast do you personalize?
+* How do you evaluate cold-start performance?
+### Sequential & Session-Based Modeling
 “How do you use listening sequences?”
 #### Expected topics
 * Markov chains (baseline)
