@@ -134,13 +134,13 @@ Used to:
 * Artist diversity
 #### Follow-ups
 * Pointwise vs pairwise vs listwise loss
-> 1. Pointwise Approach: Predicts an absolute score for each document, aiming to minimize the error between predicted and actual scores (e.g., Logistic Regression).
+  * Pointwise Approach: Predicts an absolute score for each document, aiming to minimize the error between predicted and actual scores (e.g., Logistic Regression).
 > > 1. Pros: Easy to implement, fast training.
 > > 1. Cons: Misses query context, disregards relative ordering, sensitive to noise.
-> 2. Pairwise Approach: Compares pairs of documents (\(d_{i},d_{j}\)) and tries to minimize the number of inversions in the ranking (e.g., RankNet, SVM).
+  * Pairwise Approach: Compares pairs of documents (\(d_{i},d_{j}\)) and tries to minimize the number of inversions in the ranking (e.g., RankNet, SVM).
 > > 2. Pros: Better balance of efficiency and performance than pointwise; models relative ordering.
 > > 2. Cons: Can be slow on large datasets due to \(O(N^{2})\) pairs.
-> 3. Listwise Approach: Considers the entire list of documents for a query at once to optimize ranking metrics directly, such as NDCG (e.g., ListNet).
+  * Listwise Approach: Considers the entire list of documents for a query at once to optimize ranking metrics directly, such as NDCG (e.g., ListNet).
 > > 3. Pros: Provides richest learning signals, usually offers the best ranking performance.
 > > 3. Cons: Computationally complex and harder to implement. 
 * Position bias
