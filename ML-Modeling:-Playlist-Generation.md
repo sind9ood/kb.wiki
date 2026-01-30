@@ -1,4 +1,5 @@
 ## Where LLM is useful
+### Objectives
 #### Search in natural language
 #### Handling playlist	
 * LLM strengths: Narrative flow, Transitions, Theme consistency
@@ -7,6 +8,22 @@
 #### Syntheic data generation for cold start?
 * Pseudo-playlists, User preference statements, Mood labels
 #### Disambiguation process
+
+### LLM Usage Patterns (Key Design Choices)
+#### Pattern 1: LLM as **Intent Interpreter**
+* Parse vague natural language
+* Convert to structured constraints
+#### Pattern 2: LLM as **Embedding Generator**
+* Lyrics → song embeddings
+* Query → semantic embedding
+* Playlist → theme embedding
+#### Pattern 3: LLM as **Reasoner**
+* Why this song?
+* Why this playlist order?
+* Cold start user bootstrapping
+#### Pattern 4: LLM as **Orchestrator**
+* Choose which recommender to use
+* Decide exploration vs exploitation
 
 ## Problem Scoping & Product Definition
 ### Business Goals (define first, always)
@@ -141,29 +158,7 @@ Apply **only to top N (e.g. 50)**
 * Reasoning trace (optional)
 > ⚠️ Use carefully due to latency & cost
 
-## 6. LLM Usage Patterns (Key Design Choices)
 
-### Pattern 1: LLM as **Intent Interpreter**
-
-* Parse vague natural language
-* Convert to structured constraints
-
-### Pattern 2: LLM as **Embedding Generator**
-
-* Lyrics → song embeddings
-* Query → semantic embedding
-* Playlist → theme embedding
-
-### Pattern 3: LLM as **Reasoner**
-
-* Why this song?
-* Why this playlist order?
-* Cold start user bootstrapping
-
-### Pattern 4: LLM as **Orchestrator**
-
-* Choose which recommender to use
-* Decide exploration vs exploitation
 
 
 ## 7. Evaluation Strategy
