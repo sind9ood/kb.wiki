@@ -76,8 +76,14 @@ Serving API
 ```
 LLM is **not everywhere**, but at **key leverage points**.
 
-## Candidate Generation (Recall Stage)
+## Candidate Generation
 You want **hundreds → thousands** of candidates.
+### Source of candidates
+* Similar playlists (embedding search)
+* User’s historical favorites
+* Collaborative filtering neighbors
+* Content-based audio similarity
+* Fresh / trending (controlled injection)
 ### Classic Methods (still best)
 * Collaborative filtering (ALS / matrix factorization)
 * Two-tower (user embedding × song embedding)
