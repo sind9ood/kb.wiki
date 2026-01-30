@@ -169,6 +169,15 @@ Apply **only to top N (e.g. 50)**
 #### Follow-ups
 * How fast do you personalize?
 * How do you evaluate cold-start performance?
+### Bias, Fairness & Business Constraints
+#### Expected Questions
+“How do you prevent popularity bias?”
+“How do you ensure fair exposure for artists?”
+#### Expected topics
+* Re-ranking with constraints
+* Diversity regularization
+* Exploration budgets
+* Multi-objective optimization
 ### Sequential & Session-Based Modeling
 “How do you use listening sequences?”
 #### Expected topics
@@ -206,56 +215,46 @@ Especially for LLM outputs:
 * Explanation quality
 * Hallucination checks
 
-## 8. Deployment Architecture
-
-### 8.1 Online Serving
-
-* Candidate retrieval → low latency (<50ms)
-* Ranking → <100ms
+## Deployment Architecture
+### Online Serving
+#### How would this system work in real time?
+* Streaming events (Kafka)
+* Online features (recent plays)
+* Approximate nearest neighbors (FAISS)
+* Caching strategies
+* Latency vs accuracy trade-offs
 * LLM calls:
-
   * Cached
   * Batched
   * Only when needed
-
-### 8.2 Caching Strategy
-
+### Caching Strategy
 * Embeddings (static)
 * Popular queries
 * Playlist generation results
-
-### 8.3 Cost Control
-
+### Cost Control
 * Smaller LLM for intent parsing
 * Larger LLM only for:
-
   * Playlist creation
   * Conversational sessions
 
-## 9. Monitoring & Maintenance
-
-### 9.1 Model Monitoring
-
-* Drift detection (embeddings & features)
-* Performance decay
-* Cold-start success rate
-
-### 9.2 LLM-Specific Monitoring
-
+## Monitoring & Maintenance
+### Recommendations suddenly get worse. What do you check?”
+* Data drift
+* Feature freshness
+* Logging bugs
+* Model staleness
+* A/B traffic split issues
+### LLM-Specific Monitoring
 * Hallucination rate
 * Unsafe or irrelevant outputs
 * Prompt regressions
-
-### 9.3 Feedback Loops
-
+### Feedback Loops
 * Use user skips & likes to:
-
   * Fine-tune embeddings
   * Update ranking weights
   * Improve prompt templates
 
-# 10. Future Enhancements
-
+# Future Enhancements
 * Multimodal models (audio + text)
 * Personalized prompt tuning
 * Reinforcement learning with human feedback (RLHF)
