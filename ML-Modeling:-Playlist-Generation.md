@@ -209,6 +209,17 @@ Apply **only to top N (e.g. 50)**
 * Why offline metrics don’t match online
 * A/B testing pitfalls
 * Guardrail metrics (fatigue, diversity loss)
+### Contextual bandits / exploration budget
+#### Bandit-style logic
+* Reserve X% of recommendations for:
+  * New
+  * Uncertain
+  * High-velocity items
+* Reward:
+  * Save
+  * Playlist add
+  * Full listen
+  * Replays
 ### Human-in-the-Loop
 Especially for LLM outputs:
 * Sampled playlist review
