@@ -71,6 +71,8 @@ Entity Resolver (catalog-aware)
         ↓
 Constraint Validator
         ↓
+Style Reference Grounding
+        ↓
 Query Re-writing & Expansion
         ↓
 Candidate Generation
