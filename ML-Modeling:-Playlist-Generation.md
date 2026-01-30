@@ -182,36 +182,26 @@ Apply **only to top N (e.g. 50)**
 * How do you handle repeat listening?
 
 ## Evaluation Strategy
-
 ### Offline Evaluation
-
-Classic metrics:
-
 * Precision@K
 * Recall@K
 * NDCG
 * Coverage
 * Novelty / diversity
-
-LLM-specific:
-
+#### LLM-specific
 * Intent match accuracy
 * Semantic relevance (human-rated)
-
-### 7.2 Online Evaluation (Critical)
-
-* A/B testing
-* Interleaving tests
-* Guardrail metrics:
-
-  * Skip rate
-  * Session abandonment
-  * Latency
-
-### 7.3 Human-in-the-Loop
-
+### Online Evaluation (Critical)
+* Play-through rate
+* Skip rate
+* Session length
+* Long-term retention
+### Follow-ups
+* Why offline metrics don’t match online
+* A/B testing pitfalls
+* Guardrail metrics (fatigue, diversity loss)
+### Human-in-the-Loop
 Especially for LLM outputs:
-
 * Sampled playlist review
 * Explanation quality
 * Hallucination checks
