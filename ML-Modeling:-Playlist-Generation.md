@@ -9,15 +9,26 @@
 * Disambiguation process
 
 # System Design
-## 1. Problem Scoping & Product Definition
-### 1.1 Business Goals (define first, always)
+## Problem Scoping & Product Definition
+### Business Goals (define first, always)
 Typical objectives (pick 1–2 primary):
 * 🎧 Increase **listening time / session length**
 * ❤️ Improve **user satisfaction** (likes, saves, low skips)
 * 🔁 Boost **discovery** of long-tail content
 * 🧠 Provide **explainable / conversational** recommendations
-
-LLMs shine when:
+### E2E Design Topics
+#### Basic coverage
+* Problem framing: Home feed? Playlists? Radio? Search? Notifications?
+* User signals (implicit >> explicit)
+* Candidate generation → ranking → post-processing
+* Offline training + online serving
+* Evaluation (offline + online A/B)
+#### Follow-ups
+* Cold start (new user / new song)
+* Exploration vs exploitation
+* Personalization vs popularity bias
+* Latency constraints (sub-100ms?)
+### LLMs shine when:
 * User intent is **ambiguous, emotional, contextual**
 * You want **natural language interaction** (“songs for a rainy night after a breakup”)
 * You want **semantic reasoning across metadata, lyrics, and user text**
