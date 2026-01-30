@@ -1,12 +1,12 @@
 # Where LLM is useful
-* Search in natural language
-* Handling playlist	
-> * LLM strengths: Narrative flow, Transitions, Theme consistency
-* Re-ranking
-> * Contrastive learning with text supervision
-* Syntheic data generation for cold start?
-> * Pseudo-playlists, User preference statements, Mood labels
-* Disambiguation process
+#### Search in natural language
+#### Handling playlist	
+* LLM strengths: Narrative flow, Transitions, Theme consistency
+#### Re-ranking
+* Contrastive learning with text supervision
+#### Syntheic data generation for cold start?
+* Pseudo-playlists, User preference statements, Mood labels
+#### Disambiguation process
 
 # System Design
 ## Problem Scoping & Product Definition
