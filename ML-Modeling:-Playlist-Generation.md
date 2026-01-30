@@ -158,6 +158,27 @@ Apply **only to top N (e.g. 50)**
 * Reasoning trace (optional)
 > ⚠️ Use carefully due to latency & cost
 
+## Edge Case 1: Cold Start
+### Cold Start: New Song
+#### Sub-Edge case
+* New song by famous artist
+* New song by unknown indie artist
+* Region-specific release dates
+#### Typical solutions
+* Artist priors
+* Audio/content embeddings
+* Exploration budget
+* Time-decayed popularity
+#### Note
+`Cold-start items enter through content-based and artist-boosted candidate pools rather than CF.`
+### Cold Start: New User
+#### Problem
+* No personalization signals
+* Risk of generic recommendations
+#### Fixes
+* Onboarding questions
+* Demographic/region priors
+* Popular + diverse bootstrap
 ## Design Criteria
 ### Cold Start Problems
 “How do you recommend for a new user or a new song?”
