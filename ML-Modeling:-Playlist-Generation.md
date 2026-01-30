@@ -57,29 +57,29 @@ LLM (optional re-ranking + explanation)
         ↓
 Serving API
 ```
-
 LLM is **not everywhere**, but at **key leverage points**.
 
-## 4. Candidate Generation (Recall Stage)
-
+## Candidate Generation (Recall Stage)
 You want **hundreds → thousands** of candidates.
-
-### 4.1 Classic Methods (still best)
-
-* Collaborative Filtering
-
-  * Matrix Factorization
-  * Neural CF
-* Item-item similarity
-* Popularity / trending
-* User embedding retrieval
-
-### 4.2 LLM-Powered Retrieval (New)
-
+### Classic Methods (still best)
+* Collaborative filtering (ALS / matrix factorization)
+* Two-tower (user embedding × song embedding)
+* Co-occurrence graphs (song-to-song)
+* Content-based (audio + metadata)
+* Popularity / trending fallback
+### Follow-ups
+#### How many candidates?
+#### How often do you refresh embeddings?
+* Real-time Updates: New interaction data is continuously fed into the model to update embeddings instantly.
+* Incremental Updates: Instead of retraining the entire model, new user-item interactions are used to fine-tune only the affected user/item embeddings.
+* Monitoring & Triggering: Using automated monitoring to detect "embedding drift"—when recommendation quality drops—to trigger an update. 
+#### How do you handle long-tail songs?
+* Two-Stage Training: This involves separating the training process for head and tail items to prevent the "seesaw" effect, where focusing on rare items hurts popular item recommendations.
+* Personalized Diversification: Optimizing recommendation lists to include diverse, less-popular items based on individual user needs, rather than just maximizing accuracy.
+* Clustering/Graph: Grouping long-tail items into clusters can significantly increase their visibility.
+### LLM-Powered Retrieval (New)
 #### (A) Semantic Song Retrieval
-
 * Encode:
-
   * Lyrics
   * Song descriptions
   * User queries
@@ -87,14 +87,11 @@ You want **hundreds → thousands** of candidates.
 * Retrieve by semantic similarity
 
 Example:
-
 > Query: “dreamy sad night drive songs”
 > → LLM embedding → retrieve songs with matching **semantic mood**
 
 #### (B) Query → Structured Intent
-
 LLM parses:
-
 ```json
 {
   "mood": "melancholic",
@@ -103,21 +100,16 @@ LLM parses:
   "style": ["alternative rock"]
 }
 ```
-
 Used to:
-
 * Filter candidates
 * Adjust ranking weights
 
-### 4.3 Hybrid Candidate Pool
-
+### Hybrid Candidate Pool
 Union of:
-
 * CF results
 * Semantic retrieval
 * Editorial rules
 * Fresh content boost
-
 
 ## 5. Ranking Models
 
