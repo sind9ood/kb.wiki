@@ -104,47 +104,32 @@ Used to:
 * Filter candidates
 * Adjust ranking weights
 
-### Hybrid Candidate Pool
-Union of:
-* CF results
-* Semantic retrieval
-* Editorial rules
-* Fresh content boost
-
 ## 5. Ranking Models
-
-### 5.1 Primary Ranking (Non-LLM)
-
-Still best for scale:
-
+### Primary Ranking (Non-LLM)
+#### Models:
 * GBDT (XGBoost / LightGBM)
 * Deep ranking models
 * Two-tower + cross-encoder hybrids
+#### Features:
+* User-song affinity
+* Recent listening similarity
+* Song freshness
+* Artist diversity
+#### Follow-ups
+* Pointwise vs pairwise vs listwise loss
+* Position bias
+* Calibration of scores
 
-Features:
-
-* User embedding
-* Song embedding
-* Interaction history
-* Context features
-* Popularity decay
-
-### 5.2 LLM-Enhanced Re-Ranking (Selective)
-
+### LLM-Enhanced Re-Ranking (Selective)
 Apply **only to top N (e.g. 50)**
-
-LLM inputs:
-
+#### LLM inputs
 * User intent
 * Short user history summary
 * Candidate song metadata
-
-LLM outputs:
-
+#### LLM outputs
 * Relevance score
 * Diversity suggestions
 * Reasoning trace (optional)
-
 > ⚠️ Use carefully due to latency & cost
 
 ## 6. LLM Usage Patterns (Key Design Choices)
