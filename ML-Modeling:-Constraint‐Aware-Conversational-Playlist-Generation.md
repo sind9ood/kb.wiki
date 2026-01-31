@@ -46,9 +46,41 @@
 Entities are extracted but NOT trusted yet.
 
 ## Entity Resolution & Validation Layer (Non-LLM)
-### Why this deserves its own block:
-* Artist/song names are ambiguous
-* LLMs hallucinate IDs
+### Candidate Generation (Recall First)
+Goal: never miss the right entity
+#### Techniques:
+* Character n-gram inverted index
+* Phonetic encodings
+* Approximate string matching
+* ANN over entity name embeddings
+#### Example:
+Input: "tayler swif"
+→ {Taylor Swift, Taylor Dayne, Swift (band)}
+### Embedding-Based Matching
+#### Use domain-specific embeddings:
+* Artist names
+* Song titles
+* Album titles
+* Multilingual aliases
+#### Similarity:
+Cosine similarity
+Learned similarity (MLP on embedding pairs)
+
+⚠️ Important:
+Embeddings alone struggle with ambiguity.
+### Contextual Disambiguation (Non-LLM)
+#### Use surrounding signals:
+* User history
+* Geography
+* Popularity priors
+* Query intent (search vs playlist)
+#### Example
+```
+Query: "Love Story"
+Context: user often listens to Taylor Swift
+→ pick Taylor Swift - Love Story
+```
+
 ### Process
 * Candidate entity lookup (search index)
 * Disambiguation using:
