@@ -78,6 +78,17 @@ Based on inactivity threshold (e.g., 30 mins)
 | Search + play | Intent-confirmed positive | 
 | Long session continuation | Implicit positive | 
 | Explicit "hide song" | Strong negative | 
+#### Exposure bias
+Users can only interact with what they see.
+* Inverse propensity weighting
+* Position-aware normalization
+* Logged policy correction
+* User activity bias
+
+Heavy listeners ≠ stronger preference.
+Fix:
+* Per-user normalization
+* Z-score or percentile
 ### Prepare Negative Data
 #### Why
 * We observe only positive interactions: play, like, add to playlist
