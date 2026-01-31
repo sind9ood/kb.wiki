@@ -18,21 +18,21 @@
 * Entity extraction
 
 Output (strict schema)
-{
-  "intent": "playlist_generation",
-  "language": "es",
-  "entities": {
-    "artists": ["Radiohead"],
-    "songs": [],
-    "genres": ["alternative rock"]
-  },
-  "constraints": {
-    "hard": ["include_artist:Radiohead"],
-    "soft": ["low_diversity", "mid_energy"],
-    "negative": []
-  },
-  "refinement_type": "initial"
-}
+`{`
+  `"intent": "playlist_generation",`
+  `"language": "es",`
+  `"entities": {`
+    `"artists": ["Radiohead"],`
+    `"songs": [],`
+    `"genres": ["alternative rock"]`
+  `},`
+  `"constraints": {`
+    `"hard": ["include_artist:Radiohead"],`
+    `"soft": ["low_diversity", "mid_energy"],`
+    `"negative": []`
+  `},`
+  `"refinement_type": "initial"`
+`}`
 
 💡 Important
 Entities are extracted but NOT trusted yet.
