@@ -225,3 +225,6 @@ This improves:
 * Latency
 * Stability
 * Debuggability
+### Use Contrastive Feedback (Pairwise preference loss)
+### Active Learning Loop
+### Human-in-the-Loop
