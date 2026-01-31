@@ -1,0 +1,42 @@
+## Goals
+* Low-latency real-time recommendations
+* High relevance + controllable diversity
+* Support conversational refinement
+* Global scale (100M+ users, 100M+ tracks)
+* Safe, explainable, debuggable
+
+## Batch vs Real-Time Pipelines (Critical Section)
+### Batch Pipeline (Offline, Daily / Hourly)
+Used for:
+* User embeddings
+* Song embeddings
+* Popularity & long-term stats
+* Model training
+```Event Log → ETL → Feature Engineering → Model Training → Model Registry```
+### Key points
+* Time-aware joins
+* Feature backfills
+* Versioned datasets
+### Real-Time Pipeline (Streaming)
+Used for:
+* Recent listens
+* Session context
+* Conversational stat
+```Events → Stream Processor → Online Feature Store````
+### Why not train online?
+* Stability
+* Debuggability
+* Cost
+
+## Feature Store (Very Important)
+### Offline Feature Store
+* Used for training
+* Large historical windows
+* Immutable, versioned
+### Online Feature Store
+* Used for inference
+* Low-latency (<5 ms)
+* TTL-based freshness
+### Key rule
+* The same feature definitions must exist in both.
+* Avoids training/serving skew.
