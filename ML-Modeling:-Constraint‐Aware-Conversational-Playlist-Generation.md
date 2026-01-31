@@ -191,3 +191,36 @@ This dramatically improves perceived quality.
   * User removes tracks
 * Regeneration
   * “Try again”
+
+### Online Correction
+#### Auto-repair loop: Add a verifier layer
+* Rule-based
+* Small classifier
+* LLM with different prompt
+#### Example:
+* Constraint says “include artist X”
+* Playlist contains 0 tracks from X
+* → auto-fix or re-ask LLM
+#### Confidence-aware
+* Conservative defaults
+* Clarification prompts
+* Reduced weight in ranking
+### Offline Correction
+#### Build a replay dataset
+* Queries where user refined
+* Queries with violations
+* Multilingual edge cases
+#### Human annotators:
+* Correct constraints
+* Validate entity extraction
+* Mark ambiguity
+### Train Specialized Lightweight Models
+Instead of one big LLM:
+* Language detection model
+* Entity extraction model
+* Constraint classifier
+LLM becomes orchestrator, not workhorse.
+This improves:
+* Latency
+* Stability
+* Debuggability
