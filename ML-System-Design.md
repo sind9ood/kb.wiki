@@ -131,8 +131,11 @@ These change slowly relative to requests.
 * Synthetic data generation if real data is scarce.
 
 ## Experimentation Framework (Beyond A/B Testing)
-### Offline-to-Online Correlation: How do you ensure your offline metrics (LogLoss, F1) actually predict your online metrics (CTR, Revenue)? If they don't align, your system design is flawed.
-### Interleaving: A specific technique for ranking systems (like search or recs) that is much more efficient than traditional A/B testing.
+### Offline-to-Online Correlation
+How do you ensure your offline metrics (LogLoss, F1) actually predict your online metrics (CTR, Revenue)? 
+If they don't align, your system design is flawed.
+### Interleaving
+A specific technique for ranking systems (like search or recs) that is much more efficient than traditional A/B testing.
 
 ## Explainability (Product + Debugging)
 ### Per-request
