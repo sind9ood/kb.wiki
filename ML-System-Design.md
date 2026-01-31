@@ -69,3 +69,23 @@ Used for:
 * Latency percentiles
 * Error rates
 * Cache hit ratio
+
+## Explainability (Product + Debugging)
+### Per-request
+* “Because you listened to…”
+* Top contributing features
+### System-level
+* Feature importance tracking
+* Slice-based metrics
+
+## Failure & Disaster Recovery
+### Common failures
+* Feature store outage
+* Bad model deployment
+* Corrupt embeddings
+### Recovery
+* Fallback to popularity model
+* Cached recommendations
+* Kill switch for new logic
+### Say this explicitly:
+“The system must degrade gracefully.”
