@@ -37,3 +37,53 @@
 
 💡 Important
 Entities are extracted but NOT trusted yet.
+
+## Entity Resolution & Validation Layer (Non-LLM)
+### Why this deserves its own block:
+* Artist/song names are ambiguous
+* LLMs hallucinate IDs
+### Process
+* Candidate entity lookup (search index)
+* Disambiguation using:
+  * Popularity
+  * User listening history
+  * Locale
+* Resolve → canonical IDs
+```
+{
+  "artist_id": "spotify:artist:xyz123",
+  "confidence": 0.97
+}
+```
+If low confidence → clarification request (rare but allowed).
+
+## Conversational State as a Constraint Graph (KEY IDEA)
+Instead of raw chat history, maintain a Constraint State Object.
+
+### Example
+```
+{
+  "must_include": ["artist:Radiohead"],
+  "exclude": ["genre:pop"],
+  "diversity_level": 0.3,
+  "novelty": 0.6,
+  "energy_range": [0.4, 0.6]
+}
+```
+
+### On refinement
+“Too diverse, and missing Radiohead”
+
+LLM output:
+```
+{
+  "update": {
+    "diversity_level": "decrease",
+    "must_include": ["artist:Radiohead"]
+  }
+}
+```
+#### This prevents:
+* Prompt drift
+* Conflicting constraints
+* Re-parsing entire history
