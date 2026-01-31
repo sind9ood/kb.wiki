@@ -99,7 +99,38 @@ LLM output:
 * Embedding-based retrieval
 * Playlist-intent embedding
 * Similar user sessions
-### Results are merged with quotas:
+### Results are merged with quotas
 `30% hard-constraint`
 `60% soft-constraint`
 `10% exploration`
+
+## Ranking as Constraint Satisfaction Optimization
+Ranking is not pure relevance scoring anymore.
+### Objective function
+score =
+  relevance
++ λ1 * constraint_satisfaction
++ λ2 * user_affinity
+− λ3 * diversity_penalty
+− λ4 * repetition_penalty
+### Examples
+If “too narrow” → decrease repetition penalty
+If “too diverse” → increase artist clustering
+
+## LLM-B: Constraint Compliance Verifier (NEW)
+After playlist creation:
+### Input
+* Playlist metadata summary
+* Constraints
+### Output
+{
+  "violations": [],
+  "coverage": {
+    "Radiohead": 3
+  },
+  "diversity_score": 0.32
+}
+### If violation detected:
+* Auto-repair (re-rank / inject)
+* Or explain transparently
+💡 This drastically reduces user frustration.
