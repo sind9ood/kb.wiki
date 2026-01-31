@@ -66,13 +66,18 @@ Based on inactivity threshold (e.g., 30 mins)
 * Next-track prediction
 * Intent detection
 ### Label Construction
-#### Implicit Positive signal
-* Played > 30 sec
-* Replayed
-* Added to playlist
-#### Implicit Negative signal
-* Skipped < 5 sec
-* Explicit “hide song”
+<h3 data-start="795" data-end="830">Common user interaction signals</h3>
+Signal | Meaning
+-- | --
+Full play | Strong positive
+Skip (early) | Strong negative
+Skip (late) | Mild negative
+Replay | Strong positive
+Like / save | Very strong positive
+Add to playlist | Very strong positive
+Search + play | Intent-confirmed positive
+Long session continuation | Implicit positive
+Explicit "hide song" | Strong negative
 ### Prepare Negative Data
 #### Why
 * We observe only positive interactions: play, like, add to playlist
