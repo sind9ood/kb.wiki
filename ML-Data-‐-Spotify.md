@@ -66,7 +66,7 @@ Based on inactivity threshold (e.g., 30 mins)
 * Next-track prediction
 * Intent detection
 ### Label Construction
-<h3 data-start="795" data-end="830">Common user interaction signals</h3>
+#### Common user interaction signals
 Signal | Meaning
 -- | --
 Full play | Strong positive
