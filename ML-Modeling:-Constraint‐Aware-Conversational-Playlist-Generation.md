@@ -10,11 +10,11 @@
 * Hard constraints (“must include Radiohead”)
 
 ## Agentic View
-### Conversation & Intent Agent
-### Constraint Extraction Agent
-### Entity Resolution Tool
-### Playlist Planner Agent
-### Verifier / Repair Agent
+* Conversation & Intent Agent
+* Constraint Extraction Agent
+* Entity Resolution Tool
+* Playlist Planner Agent
+* Verifier / Repair Agent
 
 ## LLM-A: Multilingual Semantic + Constraint Parser
 ### Responsibilities
