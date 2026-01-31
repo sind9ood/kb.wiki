@@ -112,7 +112,8 @@ Can be micro-batched.
 ### Batch / Long-Term Features (Daily+)
 Should not be streamed.
 * User taste embeddings
+  * Long-term genre affinity
+  * Current playlists
 * Song embeddings
-* Long-term genre affinity
+  * Global popularity
 * Artist similarity graph
-* Global popularity
