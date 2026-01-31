@@ -134,3 +134,36 @@ After playlist creation:
 * Auto-repair (re-rank / inject)
 * Or explain transparently
 💡 This drastically reduces user frustration.
+
+## Conversational Feedback Loop (Refinement Engine)
+### User says:
+“Still too narrow and feels repetitive”
+
+### Flow:
+* LLM detects dissatisfaction + reason
+* Constraint graph updated:
+  * Increase diversity
+  * Reduce artist repetition cap
+* Re-rank using existing candidates
+* Partial regeneration (fast)
+
+⚠️ Important:
+Do not restart from scratch
+Preserve liked tracks if possible
+
+## Multilingual Support (Correct Way)
+### LLM handles:
+* Parsing
+* Translation
+* Intent
+### Models & indices stay:
+* Language-agnostic (embeddings)
+* Unified entity IDs
+### User sees:
+* Original language responses
+* Localized explanations
+
+## Explainability Layer (Trust Builder)
+LLM generates natural-language explanations:
+`“I added more artists while keeping Radiohead as the core, and slightly increased tempo variation to reduce repetition.”`
+This dramatically improves perceived quality.
