@@ -67,17 +67,17 @@ Based on inactivity threshold (e.g., 30 mins)
 * Intent detection
 ### Label Construction
 #### Common user interaction signals
-Signal | Meaning
--- | --
-Full play | Strong positive
-Skip (early) | Strong negative
-Skip (late) | Mild negative
-Replay | Strong positive
-Like / save | Very strong positive
-Add to playlist | Very strong positive
-Search + play | Intent-confirmed positive
-Long session continuation | Implicit positive
-Explicit "hide song" | Strong negative
+| Signal | Meaning |
+| -- | -- | 
+| Full play | Strong positive | 
+| Skip (early) | Strong negative | 
+| Skip (late) | Mild negative | 
+| Replay | Strong positive | 
+| Like / save | Very strong positive | 
+| Add to playlist | Very strong positive | 
+| Search + play | Intent-confirmed positive | 
+| Long session continuation | Implicit positive | 
+| Explicit "hide song" | Strong negative | 
 ### Prepare Negative Data
 #### Why
 * We observe only positive interactions: play, like, add to playlist
