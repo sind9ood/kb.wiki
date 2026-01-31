@@ -167,3 +167,27 @@ Preserve liked tracks if possible
 LLM generates natural-language explanations:
 `“I added more artists while keeping Radiohead as the core, and slightly increased tempo variation to reduce repetition.”`
 This dramatically improves perceived quality.
+
+## Feedback Loop
+### Make Errors Observable
+* Raw user query
+* LLM structured output
+* Resolved entities
+* Applied constraints
+* Final playlist summary
+* User actions after response
+### Classify Failure Types (Critical for Learning)
+* ❌ Missed hard constraint (“didn’t include artist X”)
+* ❌ Wrong constraint polarity (“less diverse” → increased diversity)
+* ❌ Entity resolution mismatch
+* ❌ Over-interpretation (hallucinated constraints)
+* ❌ Language misinterpretation
+### Use Explicit User Feedback as Supervision
+#### Feedback signals
+* Manual refinement
+  *“Include more Radiohead”
+  *“Too narrow”
+* Edits
+  * User removes tracks
+* Regeneration
+  * “Try again”
