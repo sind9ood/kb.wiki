@@ -9,6 +9,13 @@
 * Soft constraints (“not too diverse”)
 * Hard constraints (“must include Radiohead”)
 
+## Agentic View
+### Conversation & Intent Agent
+### Constraint Extraction Agent
+### Entity Resolution Tool
+### Playlist Planner Agent
+### Verifier / Repair Agent
+
 ## LLM-A: Multilingual Semantic + Constraint Parser
 ### Responsibilities
 * Language detection
@@ -134,6 +141,38 @@ After playlist creation:
 * Auto-repair (re-rank / inject)
 * Or explain transparently
 💡 This drastically reduces user frustration.
+
+## Playlist Planner Agent (Core Intelligence)
+### Inputs
+* Constraint graph
+* User profile embeddings
+* Available retrieval tools
+### Responsibilities
+* Decide retrieval strategy
+* Set ranking weights
+* Determine candidate quotas
+
+Example plan:
+```
+{
+  "retrieval": {
+    "radiohead_tracks": 20,
+    "similar_artists": 60,
+    "exploration": 10
+  },
+  "ranking_weights": {
+    "relevance": 0.7,
+    "diversity_penalty": 0.4,
+    "repetition_penalty": 0.5
+  }
+}
+```
+
+### Tool Invocation (Deterministic Systems)
+The agent calls tools like:
+* retrieve_candidates()
+* rank_candidates()
+* rerank_with_constraints()
 
 ## Conversational Feedback Loop (Refinement Engine)
 ### User says:
