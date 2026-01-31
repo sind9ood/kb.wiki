@@ -43,6 +43,59 @@ Used for:
 * The same feature definitions must exist in both.
 * Avoids training/serving skew.
 
+## Caching
+```
+User → Intent Cache (LLM)
+     → Candidate Cache (Top-N)
+     → On-the-fly reranking:
+          - diversity
+          - repetition penalty
+          - constraint deltas
+     → Playlist
+```
+### Parsed Intent & Constraints (LLM Output)
+#### Example
+User says:
+“Chill Korean indie, female vocals, no IU”
+```
+LLM output:
+
+{
+  "genres": ["k-indie"],
+  "mood": "chill",
+  "constraints": {
+    "exclude_artists": ["IU"],
+    "vocal": "female"
+  }
+}
+```
+#### Why cache?
+* LLM calls are expensive
+* Refinement often modifies one constraint
+### Candidate Set (Very Important)
+* Instead of caching final playlist:
+* Cache a large candidate pool (e.g., 500–5,000 tracks)
+#### Example
+* CandidateSet(user, intent, time_window)
+#### Includes:
+* Track IDs
+* Base relevance score
+* Embeddings
+* Metadata (artist, genre, year)
+#### Why?
+* “Smart shuffle”, “diverse”, “narrow”, “refine” can all be applied locally.
+#### TTL
+* Short (5–30 min)
+* Longer for cold-start users
+### Embeddings (Almost Always Cache)
+* User embeddings
+* Track embeddings
+* Query embeddings
+These change slowly relative to requests.
+#### Storage
+* Feature store (offline)
+* Redis / in-memory cache (online)
+
 ## Model Serving & Deployment
 ### Serving
 * Stateless inference services
