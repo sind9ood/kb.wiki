@@ -78,9 +78,36 @@ Based on inactivity threshold (e.g., 30 mins)
 * Song appeared in playlist but never played
 * Song not interacted with after long time window
 #### Negative Sampling
-Uniform random sampling
-Exporsure-aware negative sampling
-Popularity-based negative sampling
-Hard negative sampling
-Skip-based negatives
-Time-Aware Negative Sampling
+* Uniform random sampling
+* Exporsure-aware negative sampling
+* Popularity-based negative sampling
+* Hard negative sampling
+* Skip-based negatives
+* Time-Aware Negative Sampling
+
+## Feature Categories by Update Frequency
+### Real-Time / Streaming Features
+#### User-level
+* Recent listens (last N tracks)
+* Session context
+* Recent skips
+* Conversational feedback (“too diverse”)
+#### Item-level
+* Very recent popularity spikes
+* Viral trend indicators
+#### Search-related
+* Last query embedding
+* Last clicked result
+### Near-Real-Time Features
+Can be micro-batched.
+* Rolling 1h / 6h popularity
+* Short-term artist momentum
+* Regional trending stats
+* Fresh releases boost
+### Batch / Long-Term Features (Daily+)
+Should not be streamed.
+* User taste embeddings
+* Song embeddings
+* Long-term genre affinity
+* Artist similarity graph
+* Global popularity
