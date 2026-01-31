@@ -53,3 +53,17 @@ Used for:
 ### Rollback
 * Swap model pointer
 * No data reprocessing needed
+
+## Monitoring & Observability (Don’t Skip)
+### Data Monitoring
+* Feature distribution drift
+* Missing features
+* Null spikes
+### Model Monitoring
+* Prediction distribution drift
+* Confidence collapse
+* Online vs offline metric divergence
+### System Monitoring
+* Latency percentiles
+* Error rates
+* Cache hit ratio
