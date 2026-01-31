@@ -49,6 +49,8 @@ Learned audio embeddings (e.g., from contrastive learning on audio clips)
 * Timestamp
 * Device
 * Location (coarse)
+#### Playlist, Search Result
+
 
 ## Data Preparation & Processing Pipeline
 ### Event Logging
