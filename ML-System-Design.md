@@ -135,7 +135,8 @@ These change slowly relative to requests.
 How do you ensure your offline metrics (LogLoss, F1) actually predict your online metrics (CTR, Revenue)? 
 If they don't align, your system design is flawed.
 ### Interleaving
-A specific technique for ranking systems (like search or recs) that is much more efficient than traditional A/B testing.
+* A/B testing splits users into groups to view different versions (A or B) 
+* interleaving blends results from both algorithms into one list for the same user
 
 ## Explainability (Product + Debugging)
 ### Per-request
