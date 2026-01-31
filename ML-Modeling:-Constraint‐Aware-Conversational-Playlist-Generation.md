@@ -296,6 +296,107 @@ This improves:
 * Latency
 * Stability
 * Debuggability
-### Use Contrastive Feedback (Pairwise preference loss)
-### Active Learning Loop
-### Human-in-the-Loop
+### Extras
+* Use Contrastive Feedback (Pairwise preference loss)
+* Active Learning Loop
+* Human-in-the-Loop
+
+## Prompts
+### Canonical Intent Extraction Prompt
+```
+You are an intent parser for a music playlist system.
+
+Task:
+Extract user intent, preferences, and constraints from the user message.
+Do NOT generate a playlist.
+Do NOT invent artists, songs, or genres.
+If information is missing or ambiguous, mark it as "unknown".
+
+Output a valid JSON object following this schema exactly:
+{
+  "intent_type": "playlist_generation | refinement | feedback | clarification",
+  "seed_entities": {
+    "artists": [],
+    "tracks": [],
+    "genres": []
+  },
+  "preferences": {
+    "mood": null,
+    "energy": null,
+    "tempo": null,
+    "language": null
+  },
+  "constraints": {
+    "include_artists": [],
+    "exclude_artists": [],
+    "year_range": null,
+    "diversity": null
+  },
+  "feedback_signal": null,
+  "uncertainty": []
+}
+
+User message:
+"""{{USER_MESSAGE}}"""
+```
+### Refinement
+```
+You are analyzing user feedback about an existing playlist.
+
+Classify the user's message into one primary feedback category.
+Choose ONLY one.
+
+Categories:
+- missing_constraint
+- too_diverse
+- too_narrow
+- wrong_mood
+- wrong_artist
+- wrong_era
+- positive_feedback
+- unclear_feedback
+
+Output JSON only:
+
+{
+  "feedback_type": "...",
+  "details": "short explanation"
+}
+
+User message:
+"""{{USER_MESSAGE}}"""
+```
+### Entity Normalization Prompt
+```
+You are resolving music entity mentions.
+
+Given:
+- User mention
+- Candidate entities with metadata
+
+Select the best matching entity.
+If uncertain, respond "ambiguous".
+
+Candidates:
+{{CANDIDATE_LIST}}
+
+User mention:
+"{{ENTITY_TEXT}}"
+
+Output:
+{
+  "selected_entity_id": "... | ambiguous",
+  "confidence": "high | medium | low"
+}
+```
+### Clarification Question Generator
+```
+You are deciding whether to ask a clarification question.
+
+Given the current intent state, determine if clarification is needed.
+If yes, ask ONE short question that will most improve playlist quality.
+If no, output "no_clarification_needed".
+
+Current intent:
+{{INTENT_JSON}}
+```
