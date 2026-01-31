@@ -12,6 +12,7 @@ Used for:
 * Song embeddings
 * Popularity & long-term stats
 * Model training
+
 ```Event Log → ETL → Feature Engineering → Model Training → Model Registry```
 ### Key points
 * Time-aware joins
@@ -22,7 +23,8 @@ Used for:
 * Recent listens
 * Session context
 * Conversational stat
-```Events → Stream Processor → Online Feature Store````
+
+```Events → Stream Processor → Online Feature Store```
 ### Why not train online?
 * Stability
 * Debuggability
