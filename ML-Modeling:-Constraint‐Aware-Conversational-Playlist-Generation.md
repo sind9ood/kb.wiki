@@ -220,6 +220,7 @@ Instead of one big LLM:
 * Entity extraction model
 * Constraint classifier
 LLM becomes orchestrator, not workhorse.
+
 This improves:
 * Latency
 * Stability
