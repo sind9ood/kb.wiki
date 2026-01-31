@@ -35,6 +35,10 @@ Learned audio embeddings (e.g., from contrastive learning on audio clips)
 #### Behavioral signals
 * Long-term taste profile (genre, mood, tempo)
 * Short-term intent (recent session context)
+#### Implicit data
+* Playlist
+* Search Result
+
 ### Interactions
 #### Implicit feedback (primary)
 * Play
@@ -49,7 +53,6 @@ Learned audio embeddings (e.g., from contrastive learning on audio clips)
 * Timestamp
 * Device
 * Location (coarse)
-#### Playlist, Search Result
 
 
 ## Data Preparation & Processing Pipeline
