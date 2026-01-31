@@ -40,3 +40,16 @@ Used for:
 ### Key rule
 * The same feature definitions must exist in both.
 * Avoids training/serving skew.
+
+## Model Serving & Deployment
+### Serving
+* Stateless inference services
+* Model + feature version pinned
+* Shadow deployments
+### Deployment Strategy
+* Canary releases
+* A/B testing
+* Feature flags
+### Rollback
+* Swap model pointer
+* No data reprocessing needed
