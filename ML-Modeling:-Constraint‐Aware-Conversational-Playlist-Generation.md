@@ -87,3 +87,19 @@ LLM output:
 * Prompt drift
 * Conflicting constraints
 * Re-parsing entire history
+
+## Dual Retrieval Strategy (Constraint-Aware)
+### A. Hard-Constraint Retriever
+#### Filter-first retrieval
+#### Example:
+* All tracks by Radiohead
+* Tracks in specific language
+* Explicit inclusions
+### B. Soft-Constraint Retriever
+* Embedding-based retrieval
+* Playlist-intent embedding
+* Similar user sessions
+### Results are merged with quotas:
+`30% hard-constraint`
+`60% soft-constraint`
+`10% exploration`
