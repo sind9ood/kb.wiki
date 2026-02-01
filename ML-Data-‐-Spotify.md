@@ -188,3 +188,70 @@ Better:
 * Fans want precision
 * Explorers want surprise
 * New users need constraints inferred carefully
+
+## Artist
+### Artist Embeddings
+#### From Metadata
+* Genre(s)
+* Country / language
+* Debut year
+* Label / indie vs major
+* Popularity level (global + regional)
+#### Content-Based
+* Aggregated audio embeddings
+* Genre distributions from songs
+* Mood / energy profiles
+* Evolution over time (early vs recent works)
+#### User Interactions
+#### Artist relationships (graph features)
+* Similar artists (collab, co-listening)
+* Producer / label connections
+* Playlist co-occurrence
+* Social & cultural proximity
+### 3. How artist info improves RECOMMENDATION 🎯
+#### Artist affinity modeling
+At user level:
+* Play share per artist
+* Recency-weighted interactions
+* Fan score
+#### Artist-aware candidate generation
+Instead of only:
+“Users who liked this song also liked…”
+
+Also:
+“Users who liked this artist liked…”
+
+This:
+* Reduces sparsity
+* Improves recall
+* Helps new songs
+#### Long-tail & fairness control
+Artist-level caps:
+* Avoid over-recommending one artist
+* Boost emerging artists related to favorites
+
+Example:
+Max N songs per artist per playlist
+
+#### Exploration via artist graph
+* Occasionally jump across artist graph edges
+* Safe exploration without random noise
+
+### How artist info helps SONG SEARCH 🔍
+#### Artist-aware query understanding
+* Entity recognition: song vs artist vs album
+* Query expansion
+  * “Taylor Swift” → top songs + recent releases
+  * “Coldplay vibe” → similar artists
+#### Artist priors in ranking
+Boost:
+* Songs from followed artists
+* Recently released tracks
+* Regionally relevant artists
+
+Ranking score example:
+```
+Score = relevance(query, song)
+      + α * user_artist_affinity
+      + β * artist_popularity_decay
+```
