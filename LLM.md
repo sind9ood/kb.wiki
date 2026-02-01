@@ -8,15 +8,15 @@
 * Pretraining uses self-supervised learning on raw text with next-token prediction.
 * Fine-tuning adapts the pretrained model to specific tasks or domains.
 * Instruction tuning trains models on (instruction, response) pairs so the model:
-> 1. Follows human intent
-> 2. Generalizes better to unseen tasks
+  * Follows human intent
+  * Generalizes better to unseen tasks
 #### RLHF (Reinforcement Learning from Human Feedback) pipeline:
 * Supervised fine-tuning (SFT)
 * Train a reward model from human preferences
 * Optimize the policy using PPO
-> 1. Reward model provides scalar reward
-> 2. Value function estimates expected reward
-> 3. Policy updated via advantage estimation
+  * Reward model provides scalar reward
+  * Value function estimates expected reward
+  * Policy updated via advantage estimation
 
 ## LLM Decoding Strategies
 #### Greedy decoding
