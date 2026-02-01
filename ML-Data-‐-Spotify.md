@@ -153,6 +153,7 @@ Different users have different goals, tolerance, and value.
 * Explorers → novelty-boosted ranking
 
 Same algorithm, different objective weights.
+
 ####(B) Different reward functions (huge for RL & bandits)
 Example reward definitions:
 Segment | Reward emphasis
