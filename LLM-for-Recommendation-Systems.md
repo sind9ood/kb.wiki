@@ -20,16 +20,16 @@
 ## Challenges 1: Data-Centric
 ### 	Cold Start
 *	Generative Recommenders: 𝑟𝑢𝑖 = LLM(“User profile: ”+𝑥𝑢 +“ Item: ”+𝑥𝑖)
-> - Prompt-based conditioning: More interpretability
-> - RAG
+  * Prompt-based conditioning: More interpretability
+  * RAG
 *	Zero-Shot Personalization
->  - Generate embeddings from LLM  Train Recommender
+  * Generate embeddings from LLM  Train Recommender
 *	Synthetic data generation (GPTRec and PromptRec)
 *	Representation Bootstrapping
->  - Synthesize embeddings (== better initialization for new users/items)
+  * Synthesize embeddings (== better initialization for new users/items)
 *	Language-Native Dialogue Systems
->  - Preference disambiguation
->  - Response interpreted by LLM
+  * Preference disambiguation
+  * Response interpreted by LLM
 *	Multi-modal systems
 *	Meta Learning, Cross-Domain Transfer
 ###	Data Sparsity
