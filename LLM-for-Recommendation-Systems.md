@@ -1,4 +1,3 @@
-## Summary
 ## Usage
 *	prompt-driven candidate retrieval
 *	language-native ranking
