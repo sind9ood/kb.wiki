@@ -11,9 +11,9 @@
 
 ## Agentic View
 * Conversation & Intent Agent
- → Language detection
- → Entity-preserving translation
- → Canonical intent extraction
+  * Language detection
+  * Entity-preserving translation
+  * Canonical intent extraction
 * Constraint Extraction Agent
 * Entity Resolution Tool
 * Playlist Planner Agent
