@@ -173,3 +173,18 @@ Better:
 * Segment-level metrics
 * Weighted aggregates
 * Guardrails per segment
+### Where segmentation matters most (Spotify examples)
+#### 🎵 Recommendation ranking
+* Different loss weights per segment
+* Diversity regularization stronger for heavy users
+#### 📢 Ads & monetization
+* Light users → fewer ads, higher quality
+* Heavy free users → optimize ad pacing
+#### 🔄 Churn prediction
+* Signals differ by segment
+* Heavy-user churn = catastrophic
+* Light-user churn = common but early-warning
+#### 🧠 LLM-based playlist generation
+* Fans want precision
+* Explorers want surprise
+* New users need constraints inferred carefully
