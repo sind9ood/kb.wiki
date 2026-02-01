@@ -154,7 +154,7 @@ Different users have different goals, tolerance, and value.
 
 Same algorithm, different objective weights.
 
-####(B) Different reward functions (huge for RL & bandits)
+#### (B) Different reward functions (huge for RL & bandits)
 Example reward definitions:
 Segment | Reward emphasis
 | -- | -- |
