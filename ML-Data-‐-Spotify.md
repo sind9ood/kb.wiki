@@ -208,7 +208,7 @@ Better:
 * Producer / label connections
 * Playlist co-occurrence
 * Social & cultural proximity
-### 3. How artist info improves RECOMMENDATION 🎯
+### How artist info improves RECOMMENDATION 🎯
 #### Artist affinity modeling
 At user level:
 * Play share per artist
