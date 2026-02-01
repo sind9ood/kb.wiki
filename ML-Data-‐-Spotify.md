@@ -145,3 +145,21 @@ Different users have different goals, tolerance, and value.
 | New users | Sparse data | Cold start |
 | Free users | Ad-tolerant (to a point) | Ad fatigue |
 | Premium users | Expect quality | Feature regression |
+### How segmentation helps ML models
+#### (A) Better recommendations
+* Heavy users → tolerate exploration & long-tail
+* Light users → need instant relevance
+* Fans → artist-centric ranking
+* Explorers → novelty-boosted ranking
+
+Same algorithm, different objective weights.
+####(B) Different reward functions (huge for RL & bandits)
+Example reward definitions:
+Segment | Reward emphasis
+| -- | -- |
+| Heavy user | Diversity + long-term satisfaction |
+| Light user | Immediate play / skip reduction |
+| Fan | Artist affinity & repeat plays |
+| New user | Session continuation |
+
+👉 One-size-fits-all reward = unstable RL system.
