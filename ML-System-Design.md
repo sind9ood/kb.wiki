@@ -5,7 +5,7 @@
 * Global scale (100M+ users, 100M+ tracks)
 * Safe, explainable, debuggable
 
-## Batch vs Real-Time Pipelines (Critical Section)
+## Batch vs Real-Time Pipelines
 ### Batch Pipeline (Offline, Daily / Hourly)
 Used for:
 * User embeddings
