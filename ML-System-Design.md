@@ -30,7 +30,7 @@ Used for:
 * Debuggability
 * Cost
 
-## Feature Store (Very Important)
+## Feature Store
 ### Offline Feature Store
 * Used for training
 * Large historical windows
