@@ -153,7 +153,6 @@ Different users have different goals, tolerance, and value.
 * Explorers → novelty-boosted ranking
 
 Same algorithm, different objective weights.
-
 #### (B) Different reward functions (huge for RL & bandits)
 Example reward definitions:
 Segment | Reward emphasis
@@ -162,5 +161,15 @@ Segment | Reward emphasis
 | Light user | Immediate play / skip reduction |
 | Fan | Artist affinity & repeat plays |
 | New user | Session continuation |
-
 👉 One-size-fits-all reward = unstable RL system.
+#### (C) Fair evaluation & metrics
+
+If you only track global CTR / playtime, you miss:
+* Heavy users dominate metrics
+* Light users silently churn
+* New users never get good recs
+
+Better:
+* Segment-level metrics
+* Weighted aggregates
+* Guardrails per segment
