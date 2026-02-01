@@ -104,21 +104,3 @@ simultaneously focus on multiple aspects of input data—such as syntax, semanti
 * Perplexity
 * Accuracy / F1
 * Human evaluation limitations
-
-## Failure Modes (Very Interview-Relevant)
-### Hallucination
-#### Main category
-* Intrinsic (Fact-Conflicting): The model generates information that contradicts its training data or real-world facts.
-* Extrinsic (Faithfulness/Context-Conflicting): The model generates information that is unsupported by or contradicts the prompt or provided source document. 
-#### Types
-* Fabrication
-* Context/Dialogue Errors: Mixing up entities, names, or relationships mentioned earlier in the conversation.
-* Logical/Reasoning Errors: Producing, for example, code that is syntactically correct but functionally useless.
-* Temporal Disorientation: Placing historical events in the wrong time period.
-* Overclaiming: Making extreme or unsupported assertions.
-* Nonsensical/Irrelevant Output: Generating text that has no coherence or relevance to the input. 
-### Exposure bias
-performance degradation caused by a mismatch between training and inference
-### Bias amplification
-### Domain shift
-### Catastrophic forgetting
