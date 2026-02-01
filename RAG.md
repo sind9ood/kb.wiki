@@ -1,9 +1,14 @@
 ## Steps
 ### Parsing, cleaning & normalization
 ### Chunking & Document segmentation
-* Fixed size, sentence-based, semantic chunking, Layout-aware chunking, Late chunkikng, Hierarchical Chunking
+* Fixed size
+* sentence-based
+* semantic chunking
+* Layout-aware chunking
+* Late chunkikng
+* Hierarchical Chunking
 ### Indexing
-* ANN (HNSW, IVF, PQ), Inverted indexes
+* ANN (HNSW, IVF, PQ)
 * Vector DB: Faiss, Chroma
 ### Query understanding & rewriting
 * Query expansion, Query rewriting, Multi-query retrieval
