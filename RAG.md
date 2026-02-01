@@ -1,16 +1,17 @@
-## Parsing, cleaning & normalization
-## Chunking & Document segmentation
+## Steps
+### Parsing, cleaning & normalization
+### Chunking & Document segmentation
 * Fixed size, sentence-based, semantic chunking, Layout-aware chunking, Late chunkikng, Hierarchical Chunking
-## Indexing
+### Indexing
 * ANN (HNSW, IVF, PQ), Inverted indexes
 * Vector DB: Faiss, Chroma
-## Query understanding & rewriting
+### Query understanding & rewriting
 * Query expansion, Query rewriting, Multi-query retrieval
-## Retrieval strategies
+### Retrieval strategies
 * Semantic similarity, Keyword search, Hybrid retrieval, Filtered retrieval, Temporal retrieval
-## Re-ranking & filtering
+### Re-ranking & filtering
 * Cross-encoders, LLM-based rerankers
-## Content assembly & Prompt engineering
+### Content assembly & Prompt engineering
 * Source ordering, Citation tagging, Grounding instructions
 
 ## The RAG Triad
