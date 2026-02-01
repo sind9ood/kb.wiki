@@ -41,51 +41,6 @@ You usually need **multiple recommenders**, not one:
 | Search            | “chill Korean indie”                       | Strong                          |
 | Conversational    | “Something like early Coldplay but sadder” | Very strong                     |
 | Playlist creation | “Workout playlist, 30 min”                 | Strong                          |
-### E2E Design Topics
-#### Basic coverage
-* Problem framing: Home feed? Playlists? Radio? Search? Notifications?
-* User signals (implicit >> explicit)
-* Candidate generation → ranking → post-processing
-* Offline training + online serving
-* Evaluation (offline + online A/B)
-#### Follow-ups
-* Cold start (new user / new song)
-* Exploration vs exploitation
-* Personalization vs popularity bias
-* Latency constraints (sub-100ms?)
-### LLMs shine when:
-* User intent is **ambiguous, emotional, contextual**
-* You want **natural language interaction** (“songs for a rainy night after a breakup”)
-* You want **semantic reasoning across metadata, lyrics, and user text**
-
-## Data Foundation (SKIP)
-
-## System Architecture (High Level)
-
-```
-User Prompt
-        ↓
-LLM-based Intent Parser
-        ↓
-Entity Resolver (catalog-aware)
-      (RAG)
-        ↓
-Constraint Validator
-        ↓
-Style Reference Grounding
-        ↓
-Query Re-writing & Expansion
-        ↓
-Candidate Generation
-   (CF / Content / Retrieval)
-        ↓
-Ranking Model
-        ↓
-LLM (optional re-ranking + explanation)
-        ↓
-Serving API
-```
-LLM is **not everywhere**, but at **key leverage points**.
 
 ## Candidate Generation
 You want **hundreds → thousands** of candidates.
