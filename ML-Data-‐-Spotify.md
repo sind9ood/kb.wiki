@@ -133,3 +133,15 @@ Should not be streamed.
 * Song embeddings
   * Global popularity
 * Artist similarity graph
+
+## User Segmentation
+Different users have different goals, tolerance, and value.
+| User type | Typical behavior | Business risk |
+| -- | -- | -- |
+| Heavy users / power users | Hours/day, playlists, follows artists | High churn cost |
+| Light / casual users | Short sessions, background listening | Drop-off risk |
+| Fans / super-fans | Repeat specific artists | Over-personalization |
+| Explorers | Always new music | Boredom if stuck |
+| New users | Sparse data | Cold start |
+| Free users | Ad-tolerant (to a point) | Ad fatigue |
+| Premium users | Expect quality | Feature regression |
