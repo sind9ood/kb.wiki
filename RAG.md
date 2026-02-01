@@ -68,7 +68,7 @@ The LLM producing the final answer grounded in retrieved context.
 * Citation enforcement
 * Answer verification
 
-## Evaluation & Quality measurements 
+## Evaluation & Quality Measurements 
 * Online: user feedback, implicit signals, A/B testing
 * LLM as a judge
 Security, Privacy, & Access Control
