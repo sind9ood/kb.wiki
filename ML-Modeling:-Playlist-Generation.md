@@ -278,29 +278,6 @@ Especially for LLM outputs:
 * Sampled playlist review
 * Explanation quality
 * Hallucination checks
-
-## Deployment Architecture
-### Online Serving
-#### How would this system work in real time?
-* Streaming events (Kafka)
-* Online features (recent plays)
-* Approximate nearest neighbors (FAISS)
-* Caching strategies
-* Latency vs accuracy trade-offs
-* LLM calls:
-  * Cached
-  * Batched
-  * Only when needed
-### Caching Strategy
-* Embeddings (static)
-* Popular queries
-* Playlist generation results
-### Cost Control
-* Smaller LLM for intent parsing
-* Larger LLM only for:
-  * Playlist creation
-  * Conversational sessions
-
 ## Monitoring & Maintenance
 ### Recommendations suddenly get worse. What do you check?”
 * Data drift
