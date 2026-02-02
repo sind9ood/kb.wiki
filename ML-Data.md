@@ -79,7 +79,9 @@
 * Categorical: one-hot, target encoding, embeddings
 * Text: TF-IDF, n-grams, embeddings
 * Time-based: lag, rolling stats
-* Aggregations: count, mean, recency: `handling time-series or sequential data, Dealing with One-to-Many Relationships`
+* Aggregations: count, mean, recency
+  * handling time-series or sequential data
+  * Dealing with One-to-Many Relationships
 ### How to handle categorical variables
 * One-hot → high cardinality issues
 * Label encoding → ordinal risk
