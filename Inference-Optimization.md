@@ -10,14 +10,15 @@
 * Flash attention
 ## Model reduction: distillation, quantization, compression
 * Distillation
-> Soft assignment, Synthetic data generation from teacher model
+  * Soft assignment
+  * Synthetic data generation from teacher model
 * Quantization
 * Sparse to Dense
 ## Inference optimization:
 * vLLM for fast inference
-> 1. Paged attention: optimize KV caching
-> 1. Continuous batching
-> 1. Prefix caching
+  * Paged attention: optimize KV caching
+  * Continuous batching
+  * Prefix caching
 * Speculative inference
 * In-flight batching
 * Multi-LoRA Serving
