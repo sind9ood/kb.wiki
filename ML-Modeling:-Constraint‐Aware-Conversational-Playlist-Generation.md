@@ -1,4 +1,4 @@
-## Input Layer: Multilingual, Conversational, Entity-Aware
+## 1. Input Layer: Multilingual, Conversational, Entity-Aware
 ### Inputs
 * User query (any language)
 * Conversation history
@@ -9,7 +9,7 @@
 * Soft constraints (“not too diverse”)
 * Hard constraints (“must include Radiohead”)
 
-## Agentic View
+## 2. Agentic View
 * Conversation & Intent Agent
   * Language detection
   * Entity-preserving translation
@@ -19,7 +19,7 @@
 * Playlist Planner Agent
 * Verifier / Repair Agent
 
-## LLM-A: Multilingual Semantic + Constraint Parser
+## 3. LLM-A: Multilingual Semantic + Constraint Parser
 ### Responsibilities
 * Language detection
 * Translation to canonical language (internal only)
@@ -48,7 +48,7 @@
 💡 Important
 Entities are extracted but NOT trusted yet.
 
-## Entity Resolution & Validation Layer (Non-LLM)
+## 4. Entity Resolution & Validation Layer (Non-LLM)
 ### Candidate Generation (Recall First)
 Goal: never miss the right entity
 #### Techniques:
@@ -99,7 +99,7 @@ Context: user often listens to Taylor Swift
 ```
 If low confidence → clarification request (rare but allowed).
 
-## Conversational State as a Constraint Graph (KEY IDEA)
+## 5. Conversational State
 Instead of raw chat history, maintain a Constraint State Object.
 
 ### Example
@@ -130,7 +130,7 @@ LLM output:
 * Conflicting constraints
 * Re-parsing entire history
 
-## Dual Retrieval Strategy (Constraint-Aware)
+## 6. Dual Retrieval Strategy (Constraint-Aware)
 ### A. Hard-Constraint Retriever
 #### Filter-first retrieval
 #### Example:
@@ -146,7 +146,7 @@ LLM output:
 `60% soft-constraint`
 `10% exploration`
 
-## Ranking as Constraint Satisfaction Optimization
+## 7. Ranking as Constraint Satisfaction Optimization
 Ranking is not pure relevance scoring anymore.
 ### Objective function
 score =
@@ -159,7 +159,7 @@ score =
 If “too narrow” → decrease repetition penalty
 If “too diverse” → increase artist clustering
 
-## LLM-B: Constraint Compliance Verifier (NEW)
+## 8. LLM-B: Constraint Compliance Verifier (NEW)
 After playlist creation:
 ### Input
 * Playlist metadata summary
@@ -177,7 +177,7 @@ After playlist creation:
 * Or explain transparently
 💡 This drastically reduces user frustration.
 
-## Playlist Planner Agent (Core Intelligence)
+## 9. Playlist Planner Agent (Core Intelligence)
 ### Inputs
 * Constraint graph
 * User profile embeddings
@@ -209,7 +209,7 @@ The agent calls tools like:
 * rank_candidates()
 * rerank_with_constraints()
 
-## Conversational Feedback Loop (Refinement Engine)
+## 10. Conversational Feedback Loop (Refinement Engine)
 ### User says:
 “Still too narrow and feels repetitive”
 
@@ -225,7 +225,7 @@ The agent calls tools like:
 Do not restart from scratch
 Preserve liked tracks if possible
 
-## Multilingual Support (Correct Way)
+## 11. Multilingual Support (Correct Way)
 ### LLM handles:
 * Parsing
 * Translation
@@ -237,12 +237,12 @@ Preserve liked tracks if possible
 * Original language responses
 * Localized explanations
 
-## Explainability Layer (Trust Builder)
+## 12. Explainability Layer (Trust Builder)
 LLM generates natural-language explanations:
 `“I added more artists while keeping Radiohead as the core, and slightly increased tempo variation to reduce repetition.”`
 This dramatically improves perceived quality.
 
-## Feedback Loop
+## 13. Feedback Loop
 ### Make Errors Observable
 * Raw user query
 * LLM structured output
@@ -304,7 +304,7 @@ This improves:
 * Active Learning Loop
 * Human-in-the-Loop
 
-## Prompts
+## 14. Prompts
 ### Canonical Intent Extraction Prompt
 ```
 You are an intent parser for a music playlist system.
