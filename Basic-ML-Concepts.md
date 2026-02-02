@@ -67,6 +67,7 @@ tension between underfitting and overfitting when learning from finite data.
 #### Search Strategies
 * Grid Search vs Random Search: Grid search exhaustively searches combinations, but random search is often more efficient in high-dimensional spaces because only a few hyper-parameters usually matter.
 * Bayesian Optimization: builds a surrogate model (e.g., Gaussian Process or TPE) of performance vs hyper-parameters and chooses the next configuration using an acquisition function
+
 `acquisition function: Balances exploration vs exploitation, Examples: Expected Improvement, UCB`
 #### Practical Tuning Questions
 * How do you choose regularization strength
