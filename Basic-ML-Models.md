@@ -40,16 +40,16 @@ Q: Why not use MSE? Poor gradients, wrong noise model.
 ## Tree-Based Models
 ### Decision Trees
 #### Definition
-Recursive feature splitting
-Nonlinear boundaries
+* Recursive feature splitting
+* Nonlinear boundaries
 #### Split Criteria
-Gini impurity
-Entropy (information gain)
-MSE (regression)
+* Gini impurity
+* Entropy (information gain)
+* MSE (regression)
 #### Strengths
-Interpretable
-Handles mixed feature types
-No scaling required
+* Interpretable
+* Handles mixed feature types
+* No scaling required
 #### Weaknesses
 * High variance
 * Overfitting
