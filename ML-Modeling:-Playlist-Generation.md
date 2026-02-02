@@ -1,4 +1,4 @@
-## Where LLM is useful
+## 1. Where LLM is useful
 ### Objectives
 #### Search in natural language
 #### Handling playlist	
@@ -25,7 +25,7 @@
 * Choose which recommender to use
 * Decide exploration vs exploitation
 
-## Problem Scoping & Product Definition
+## 2. Problem Scoping & Product Definition
 ### Business Goals (define first, always)
 Typical objectives (pick 1–2 primary):
 * 🎧 Increase **listening time / session length**
@@ -59,7 +59,7 @@ Expected answers:
 
 Bonus: mention offline + online metrics divergence
 
-## Candidate Generation
+## 3. Candidate Generation
 You want **hundreds → thousands** of candidates.
 ### Source of candidates
 * Similar playlists (embedding search)
@@ -107,7 +107,7 @@ Used to:
 * Filter candidates
 * Adjust ranking weights
 
-## Ranking Models
+## 4. Ranking Models
 ### Primary Ranking (Non-LLM)
 #### Models
 * GBDT (XGBoost / LightGBM)
@@ -138,7 +138,7 @@ Apply **only to top N (e.g. 50)**
 * Reasoning trace (optional)
 > ⚠️ Use carefully due to latency & cost
 
-## Edge Case 1: Cold Start
+## 5. Edge Case 1: Cold Start
 ### Cold Start: New Song
 #### Sub-Edge case
 * New song by famous artist
@@ -160,7 +160,7 @@ Apply **only to top N (e.g. 50)**
 * Demographic/region priors
 * Popular + diverse bootstrap
 
-## Edge Case 2: Long Tail
+## 6. Edge Case 2: Long Tail
 ### General Approaches
 * Two-Stage Training: This involves separating the training process for head and tail items to prevent the "seesaw" effect, where focusing on rare items hurts popular item recommendations.
 * Personalized Diversification: Optimizing recommendation lists to include diverse, less-popular items based on individual user needs, rather than just maximizing accuracy.
@@ -239,7 +239,7 @@ Model overfits to short-term noise
 #### 💬 Interview phrase:
 “We monitor and mitigate feedback loops that amplify popularity bias.”
 
-## Bias, Fairness & Business Constraints
+## 7. Bias, Fairness & Business Constraints
 #### Expected Questions
 “How do you prevent popularity bias?”
 “How do you ensure fair exposure for artists?”
@@ -260,7 +260,7 @@ Model overfits to short-term noise
 * How do you avoid leakage?
 * How do you handle repeat listening?
 
-## Evaluation Strategy
+## 8. Evaluation Strategy
 ### Offline Evaluation
 * Precision@K
 * Recall@K
@@ -295,7 +295,7 @@ Especially for LLM outputs:
 * Sampled playlist review
 * Explanation quality
 * Hallucination checks
-## Monitoring & Maintenance
+## 9. Monitoring & Maintenance
 ### Recommendations suddenly get worse. What do you check?”
 * Data drift
 * Feature freshness
@@ -316,7 +316,7 @@ Especially for LLM outputs:
   * Update ranking weights
   * Improve prompt templates
 
-## Future Enhancements
+## 10. Future Enhancements
 * Multimodal models (audio + text)
 * Personalized prompt tuning
 * Reinforcement learning with human feedback (RLHF)
