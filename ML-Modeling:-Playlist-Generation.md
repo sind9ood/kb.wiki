@@ -42,6 +42,23 @@ You usually need **multiple recommenders**, not one:
 | Conversational    | “Something like early Coldplay but sadder” | Very strong                     |
 | Playlist creation | “Workout playlist, 30 min”                 | Strong                          |
 
+### How is playlist generation different from general recommendation?
+Key distinctions:
+* Sequence matters (ordering, transitions)
+* Global constraints (mood consistency, tempo flow, artist diversity)
+* Session-level optimization, not just item relevance
+* Need to balance coherence vs diversity
+
+### How would you define success for a playlist?
+Expected answers:
+* Skip rate
+* Completion rate
+* Save/add-to-library
+* Long-term engagement (retention, session length)
+* Diversity / novelty proxies
+
+Bonus: mention offline + online metrics divergence
+
 ## Candidate Generation
 You want **hundreds → thousands** of candidates.
 ### Source of candidates
