@@ -81,7 +81,7 @@ You want **hundreds → thousands** of candidates.
 * Monitoring & Triggering: Using automated monitoring to detect "embedding drift"—when recommendation quality drops—to trigger an update. 
 
 ### LLM-Powered Retrieval
-#### Semantic Song Retrieval
+#### (A) Semantic Song Retrieval
 * Encode:
   * Lyrics
   * Song descriptions
