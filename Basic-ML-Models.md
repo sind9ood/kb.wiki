@@ -80,13 +80,13 @@ min 1/2 * ∣∣𝑤∣∣2 + 𝐶∑𝜉𝑖
 #### Kernels
 Linear, Polynomial, RBF
 #### Strengths
-Works well in high dimensions
-Robust to overfitting
+* Works well in high dimensions
+* Robust to overfitting
 #### Weaknesses
-Hard to scale
-Kernel choice critical
+* Hard to scale
+* Kernel choice critical
 #### Interview Insight
-SVM optimizes margin, not accuracy.
+* SVM optimizes margin, not accuracy
 
 ## K-Means Clustering
 #### Objective
