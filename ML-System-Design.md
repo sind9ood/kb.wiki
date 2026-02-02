@@ -122,6 +122,15 @@ These change slowly relative to requests.
 * Latency percentiles
 * Error rates
 * Cache hit ratio
+### LLM-Specific Monitoring
+* Hallucination rate
+* Unsafe or irrelevant outputs
+* Prompt regressions
+#### LLM failure modes
+* “Playlists feel generic” → too much popularity bias
+* “Doesn’t match prompt” → intent extraction issue
+* “Too repetitive” → diversity constraint failure
+
 
 ## Data Flywheels & Active Learning
 ### The "Human-in-the-Loop" (HITL): 
