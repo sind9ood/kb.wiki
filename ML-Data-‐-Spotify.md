@@ -303,3 +303,37 @@ Score = relevance(query, song)
 #### Example:
 * sad → reflective → hopeful
 `Very hard with tags alone.`
+
+## Playlists
+human-curated weak supervision at scale
+### What signals you can extract from playlists
+#### Co-occurrence signal (the foundation)
+```
+If two songs appear together in many playlists → they’re related.
+Construct:
+(song_i, song_j) co-occurrence graph
+```
+#### Used for:
+* Similar song retrieval
+* Seed expansion
+* Cold-start
+### Playlist-level intent representation
+Represent the playlist itself.
+#### Options:
+* Average song embeddings
+* Attention-weighted aggregation
+* Sequence-aware models (if order matters)
+* playlist_embedding = g(song_embeddings)
+
+Now you can:
+* Match user intent → playlist → songs
+* Generate “playlists like this”
+### Title & description text (very powerful)
+#### Playlist titles are gold:
+* “sad indie breakup”
+* “gym hype”
+* “coding at 2am”
+#### Use:
+Text encoders → playlist intent embedding
+Jointly learn with song embeddings
+This is how text → music mapping becomes possible.
