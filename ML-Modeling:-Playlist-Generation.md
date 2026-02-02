@@ -289,28 +289,8 @@ Especially for LLM outputs:
 * Sampled playlist review
 * Explanation quality
 * Hallucination checks
-## 9. Monitoring & Maintenance
-### Recommendations suddenly get worse. What do you check?”
-* Data drift
-* Feature freshness
-* Logging bugs
-* Model staleness
-* A/B traffic split issues
-### LLM-Specific Monitoring
-* Hallucination rate
-* Unsafe or irrelevant outputs
-* Prompt regressions
-#### LLM failure modes
-* “Playlists feel generic” → too much popularity bias
-* “Doesn’t match prompt” → intent extraction issue
-* “Too repetitive” → diversity constraint failure
-### Feedback Loops
-* Use user skips & likes to:
-  * Fine-tune embeddings
-  * Update ranking weights
-  * Improve prompt templates
 
-## 10. Future Enhancements
+## 9. Future Enhancements
 * Multimodal models (audio + text)
 * Personalized prompt tuning
 * Reinforcement learning with human feedback (RLHF)
