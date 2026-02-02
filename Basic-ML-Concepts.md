@@ -53,7 +53,7 @@ tension between underfitting and overfitting when learning from finite data.
 * More data, data augmentation
 * Try simple models
 * Regularization: L1 VS L2, Weight decay (encourage flat minima)
-`Regularization is equivalent to placing a prior over parameters.`
+  * `Regularization is equivalent to placing a prior over parameters.`
 * Ensemble: Bagging, Random Forest, Model averaging
 `Dropout ≈ ensemble of subnetworks`
 * Early stopping
