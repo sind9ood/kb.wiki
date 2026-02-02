@@ -54,10 +54,12 @@ Learned audio embeddings (e.g., from contrastive learning on audio clips)
 * Device
 * Location (coarse)
 
-
 ## Data Preparation & Processing Pipeline
 ### Event Logging
 Every interaction logged as an event
+```
+(user_id, item_id, event_type, ts, context, device, session_id)
+```
 ### Sessionization
 #### Group events into listening sessions
 Based on inactivity threshold (e.g., 30 mins)
@@ -65,6 +67,30 @@ Based on inactivity threshold (e.g., 30 mins)
 * Sequential modeling
 * Next-track prediction
 * Intent detection
+### Aggregated Information
+#### User–Artist
+* plays_7d, plays_30d, plays_365d
+* skips_7d, skip_rate_30d
+* last_play_ts
+#### User–Track
+* play_count, completion_rate, avg_listen_duration
+* User–Genre
+* genre_affinity_score
+* entropy_of_genre_distribution
+#### Session / Jam
+* session_length
+* skip_density
+* contributors_count
+### Learned representations
+#### Examples
+* User taste embedding (128–512D)
+* Artist affinity vector
+* Social / Jam behavior embedding
+* Search intent embedding
+#### Update strategy
+* Periodic retraining
+* Online updates (EMA, adapter layers)
+* Distillation from heavy models → light features
 ### Label Construction
 #### Common user interaction signals
 | Signal | Meaning |
