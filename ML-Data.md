@@ -135,9 +135,9 @@
 #### SMOTE (Synthetic Minority Over-sampling Technique)
 * Purpose To balance dataset class distribution, preventing machine learning models from becoming biased toward the majority class.
 * How it Works: For a minority sample, 
-> 1. finds its k-nearest neighbors
-> 2. selects one 
-> 3. creates a new point on the line segment connecting them in the feature space
+  * finds its k-nearest neighbors
+  * selects one 
+  * creates a new point on the line segment connecting them in the feature space
 #### Why accuracy is a bad metric for imbalanced data?
 High accuracy can be achieved by predicting majority class only
 #### Evaluation metrics
