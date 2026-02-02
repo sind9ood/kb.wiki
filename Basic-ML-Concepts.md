@@ -11,8 +11,8 @@ vt​=βvt−1​+(1−β)∇L
 * Adam: Momentum + adaptive LR
 #### Learning Rate
 * controls how big each parameter update is
-> 1. Too large → divergence or oscillation
-> 2. Too small → slow convergence, stuck in poor minima
+  * Too large → divergence or oscillation
+  * Too small → slow convergence, stuck in poor minima
 * Practical Techniques
 Learning rate schedules, Warmup, Cosine decay, Adaptive LR (Adam)
 #### Convex vs Non-Convex Optimization
@@ -70,10 +70,10 @@ tension between underfitting and overfitting when learning from finite data.
 `acquisition function: Balances exploration vs exploitation, Examples: Expected Improvement, UCB`
 #### Practical Tuning Questions
 * How do you choose regularization strength
-> 1. Cross-validation
-> 2. Bias-variance tradeoff
-> 3. Stronger regularization for small data
+  * Cross-validation
+  * Bias-variance tradeoff
+  * Stronger regularization for small data
 * How do you tune batch size? 
-> 1. Larger batch → stable gradients, less noise, 
-> 2. Smaller batch → better generalization
+  * Larger batch → stable gradients, less noise, 
+  * Smaller batch → better generalization
 * Useful strategies in tuning: Cross-validation, Early stopping
