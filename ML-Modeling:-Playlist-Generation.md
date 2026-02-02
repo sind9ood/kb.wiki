@@ -9,7 +9,7 @@
 * Pseudo-playlists, User preference statements, Mood labels
 #### Disambiguation process
 
-### LLM Usage Patterns (Key Design Choices)
+### LLM Usage Patterns
 #### Pattern 1: LLM as **Intent Interpreter**
 * Parse vague natural language
 * Convert to structured constraints
@@ -42,14 +42,14 @@ You usually need **multiple recommenders**, not one:
 | Conversational    | “Something like early Coldplay but sadder” | Very strong                     |
 | Playlist creation | “Workout playlist, 30 min”                 | Strong                          |
 
-### How is playlist generation different from general recommendation?
+### Playlist generation VS Recommendation?
 Key distinctions:
 * Sequence matters (ordering, transitions)
 * Global constraints (mood consistency, tempo flow, artist diversity)
 * Session-level optimization, not just item relevance
 * Need to balance coherence vs diversity
 
-### How would you define success for a playlist?
+### Success for a playlist?
 Expected answers:
 * Skip rate
 * Completion rate
@@ -67,7 +67,7 @@ You want **hundreds → thousands** of candidates.
 * Collaborative filtering neighbors
 * Content-based audio similarity
 * Fresh / trending (controlled injection)
-### Classic Methods (still best)
+### Classic Methods
 * Collaborative filtering (ALS / matrix factorization)
 * Two-tower (user embedding × song embedding)
 * Co-occurrence graphs (song-to-song)
@@ -80,8 +80,8 @@ You want **hundreds → thousands** of candidates.
 * Incremental Updates: Instead of retraining the entire model, new user-item interactions are used to fine-tune only the affected user/item embeddings.
 * Monitoring & Triggering: Using automated monitoring to detect "embedding drift"—when recommendation quality drops—to trigger an update. 
 
-### LLM-Powered Retrieval (New)
-#### (A) Semantic Song Retrieval
+### LLM-Powered Retrieval
+#### Semantic Song Retrieval
 * Encode:
   * Lyrics
   * Song descriptions
@@ -90,9 +90,10 @@ You want **hundreds → thousands** of candidates.
 * Retrieve by semantic similarity
 
 Example:
-> Query: “dreamy sad night drive songs”
-> → LLM embedding → retrieve songs with matching **semantic mood**
-
+```
+Query: “dreamy sad night drive songs”
+→ LLM embedding → retrieve songs with matching **semantic mood**
+```
 #### (B) Query → Structured Intent
 LLM parses:
 ```json
