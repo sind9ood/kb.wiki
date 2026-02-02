@@ -124,7 +124,7 @@ Used to:
   * Pointwise Approach: Predicts an absolute score for each document, Pros: Easy to implement, fast training. Cons: Misses query context, disregards relative ordering, sensitive to noise.
   * Pairwise Approach: Compares pairs of documents (\(d_{i},d_{j}\)), Pros: Better balance of efficiency and performance than pointwise; models relative ordering. Cons: Can be slow on large datasets due to \(O(N^{2})\) pairs.
   * Listwise Approach: Considers the entire list of documents for a query, Pros: Provides richest learning signals, usually offers the best ranking performance. Cons: Computationally complex and harder to implement. 
-* Position bias
+* Position bias: Users tend to trust and click on top results, even if lower-ranked items are more relevant.
 * Calibration of scores
 
 ### LLM-Enhanced Re-Ranking (Selective)
