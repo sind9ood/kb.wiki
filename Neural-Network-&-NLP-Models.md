@@ -1,61 +1,61 @@
 # Neural Networks
 
 ## Fundamentals & Architecture
-Why do we need non-linear activation functions?
-Universal approximation theorem (intuition)
-Shallow vs deep networks
-Fully connected vs convolutional vs recurrent layers
+* Why do we need non-linear activation functions?
+* Universal approximation theorem (intuition)
+* Shallow vs deep networks
+* Fully connected vs convolutional vs recurrent layers
 ## Activations
-ReLU vs Leaky ReLU vs GELU
-Sigmoid vs softmax
-When activations saturate
-Dead ReLU problem
+* ReLU vs Leaky ReLU vs GELU
+* Sigmoid vs softmax
+* When activations saturate
+* Dead ReLU problem
 ## Training & Optimization
-Gradient descent variants (SGD, Adam)
-Backpropagation intuition
-Vanishing vs exploding gradients
-Learning rate scheduling
-Gradient clipping
+* Gradient descent variants (SGD, Adam)
+* Backpropagation intuition
+* Vanishing vs exploding gradients
+* Learning rate scheduling
+* Gradient clipping
 ## Regularization & Generalization
 ## Normalization
-Batch normalization
-Layer normalization
-Why normalization stabilizes training
-BatchNorm vs LayerNorm (important for Transformers)
+* Batch normalization
+* Layer normalization
+* Why normalization stabilizes training
+* BatchNorm vs LayerNorm (important for Transformers)
 ## Loss Functions
-MSE vs MAE
-Cross-entropy
-Hinge loss
-Label smoothing
+* MSE vs MAE
+* Cross-entropy
+* Hinge loss
+* Label smoothing
 ## Representation Learning
-Embeddings
-Latent space interpretation
-Feature learning vs manual features
+* Embeddings
+* Latent space interpretation
+* Feature learning vs manual features
 ## Scaling & Practical Issues
-Overfitting vs underfitting
-Parameter initialization
-Mixed precision training
-Model capacity vs data size
+* Overfitting vs underfitting
+* Parameter initialization
+* Mixed precision training
+* Model capacity vs data size
 
 # NLP Models
 ## Classical NLP Models
-Bag-of-Words
-n-grams
-TF-IDF
-Naive Bayes for text
-Linear classifiers for NLP
+* Bag-of-Words
+* n-grams
+* TF-IDF
+* Naive Bayes for text
+* Linear classifiers for NLP
 ## Word Representations
-One-hot encoding
-Word2Vec (CBOW vs Skip-gram)
-GloVe
-FastText
-Limitations (polysemy, OOV)
+* One-hot encoding
+* Word2Vec (CBOW vs Skip-gram)
+* GloVe
+* FastText
+* Limitations (polysemy, OOV)
 ## Sequence Models
-RNNs
-LSTM
-GRU
-Why RNNs struggle with long sequences
-Teacher forcing
+* RNNs
+* LSTM
+* GRU
+* Why RNNs struggle with long sequences
+* Teacher forcing
 ## Transformer Architecture
 #### Self-attention
 * Query (Q), Key (K), and Value (V): Each input embedding is projected into three distinct vectors—Query, Key, and Value—using learned weight matrices.
