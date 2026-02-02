@@ -150,7 +150,6 @@ Apply **only to top N (e.g. 50)**
 * Audio/content embeddings
 * Exploration budget
 * Time-decayed popularity
-#### Note
 `Cold-start items enter through content-based and artist-boosted candidate pools rather than CF.`
 ### Cold Start: New User
 #### Problem
@@ -181,19 +180,18 @@ Apply **only to top N (e.g. 50)**
 * Long-tail reweighting
 * Diversity constraints
 ### Trendy but short-lived songs (viral spikes)
-#### Problem
-Rapid spike → rapid decay
-Model overfits to short-term noise
-#### Examples
 * TikTok viral clips
 * Meme songs
 * Seasonal trends
+#### Problem
+* Rapid spike → rapid decay
+* Model overfits to short-term noise
 #### Fixes
 * Velocity + decay features
 * Trend confidence score
 * Half-life modeling
 ### Popular songs that everyone already heard
-#### ❗ Problem
+#### Problem
 * Over-recommendation fatigue
 * Redundant discovery
 * Bad UX for power users
@@ -202,19 +200,16 @@ Model overfits to short-term noise
 * Repeat-penalty
 * Novelty-aware ranking
 ### Local / regional popularity
-#### ❗ Problem
-* Global popularity ≠ local relevance
-* Cultural and language mismatch
-#### Examples
 * K-pop in Korea
 * Latin pop in Mexico
 * Regional hip-hop scenes
+#### Problem
+* Global popularity ≠ local relevance
+* Cultural and language mismatch
 #### Fixes
 * Geo-conditioned popularity
 * Regional trend models
 * Local playlist mining
-#### Interview phrase
-`“Trend detection is scoped to geography and culture, not just global counts.”`
 ### Session intent mismatch
 #### Problem
 * Same user ≠ same intent
@@ -226,7 +221,6 @@ Model overfits to short-term noise
 * Session-level embeddings
 * Context-aware ranking
 * Recent-play weighting
-#### 💬 Interview phrase:
 `“We distinguish long-term taste from short-term session intent.”`
 ### Algorithmic popularity bias & fairness
 #### Problem
@@ -237,7 +231,6 @@ Model overfits to short-term noise
 * Exposure constraints
 * Fairness-aware ranking
 * Catalog coverage metrics
-#### 💬 Interview phrase:
 “We monitor and mitigate feedback loops that amplify popularity bias.”
 
 ## 7. Bias, Fairness & Business Constraints
