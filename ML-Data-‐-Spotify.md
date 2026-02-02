@@ -281,3 +281,25 @@ Score = relevance(query, song)
       + α * user_artist_affinity
       + β * artist_popularity_decay
 ```
+
+## Lyrics
+### Thematic playlists
+#### Examples:
+“songs about healing after breakup”
+“existential late-night songs”
+#### Pipeline:
+* Encode user prompt
+* Retrieve candidate songs via lyric embeddings
+* Re-rank using audio + popularity + freshness
+* Tags help for constraints, embeddings help for ranking
+### Narrative flow
+#### Lyrics help answer:
+* Is the emotional trajectory consistent?
+* Are we mixing irony with sincerity?
+#### You can model:
+* Sentiment trajectory
+* Topic transitions
+* Emotional arcs
+#### Example:
+* sad → reflective → hopeful
+`Very hard with tags alone.`
