@@ -54,7 +54,7 @@ Goal: never miss the right entity
 #### Techniques:
 * Character n-gram inverted index
 * Phonetic encodings
-* Approximate string matching
+* Approximate string matching (synonyms, aliases)
 * ANN over entity name embeddings
 #### Example:
 Input: "tayler swif"
