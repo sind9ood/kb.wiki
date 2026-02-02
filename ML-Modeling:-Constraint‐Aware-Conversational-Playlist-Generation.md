@@ -243,13 +243,6 @@ LLM generates natural-language explanations:
 This dramatically improves perceived quality.
 
 ## 13. Feedback Loop
-### Make Errors Observable
-* Raw user query
-* LLM structured output
-* Resolved entities
-* Applied constraints
-* Final playlist summary
-* User actions after response
 ### Classify Failure Types (Critical for Learning)
 * ❌ Missed hard constraint (“didn’t include artist X”)
 * ❌ Wrong constraint polarity (“less diverse” → increased diversity)
@@ -299,10 +292,6 @@ This improves:
 * Latency
 * Stability
 * Debuggability
-### Extras
-* Use Contrastive Feedback (Pairwise preference loss)
-* Active Learning Loop
-* Human-in-the-Loop
 
 ## 14. Prompts
 ### Canonical Intent Extraction Prompt
