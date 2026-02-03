@@ -36,7 +36,7 @@
 * MNAR (Missing Not at Random): The probability of missing data is related to the unobserved data value itself (e.g., people with very high incomes refuse to report it).
 > 1. Impact: Biased and problematic; hardest to handle.
 > 2. Handling: Sensitivity analysis, specialized modeling. 
-#### How to handle missing values
+#### Hhandle missing values
 * Drop rows/features
 * Imputation strategies (mean, median)
 * Model-based imputation
@@ -57,10 +57,10 @@
 * Correlations
 * Feature-target relationships
 ### Outliers
-#### How do you detect outliers?
+#### How to detect
 * IQR (Interquartile Range) or Z-Score (3)
 * Isolated cluster or low density region
-#### Remove or keep outliers?
+#### Remove or keep
 * Remove: Measurement errors, Data entry errors, Out of target scope
 * Keep: Fraud or Anomaly Detection, Natural Variation, Underlying Trends
 * Impact of wrong keep: Bias from garbage, Overfitting 
@@ -82,7 +82,7 @@
 * Aggregations: count, mean, recency
   * handling time-series or sequential data
   * Dealing with One-to-Many Relationships
-### How to handle categorical variables
+### Handle categorical variables
 * One-hot → high cardinality issues
 * Label encoding → ordinal risk
 * Target encoding → leakage risk
@@ -91,7 +91,7 @@
 * Aggregations using future data
 * Global statistics instead of windowed
 * Using labels indirectly
-### Generate features for time-series data
+### Time-series data
 * Lag features: shift past values forward in time so the model can use historical information (e.g. Lag_1 = yesterday’s sales, Lag_7 = same weekday last week)
 * Rolling windows: Aggregate statistics over a fixed-length sliding window.
 * Expanding windows: Use all past data up to time t, instead of a fixed window.
@@ -109,7 +109,7 @@
 * Require: Linear models, SVM, KNN, Neural Networks
 * Do NOT require: Tree-based models
 ## Data Splitting & Sampling
-#### How do you split data into train/val/test?
+#### Split data into train/val/test?
 * Random split (IID)
 * Time-based split (non-IID)
 * User-level split
@@ -128,17 +128,18 @@
 * Feature Audit: Manually check each feature to ensure it would legitimately be available at the moment a prediction is needed.
 * Cross-Validation Caution: Ensure that any data-dependent preprocessing happens inside each fold of your cross-validation rather than beforehand.
 ## Imbalanced Data Handling
-#### How do you handle class imbalance?
+#### Handle class imbalance?
 * Data-level: oversampling, undersampling, SMOTE
 * Algorithm-level: class weights
 * Evaluation-level: proper metrics
-#### SMOTE (Synthetic Minority Over-sampling Technique)
+#### SMOTE 
+Synthetic Minority Over-sampling Technique
 * Purpose To balance dataset class distribution, preventing machine learning models from becoming biased toward the majority class.
 * How it Works: For a minority sample, 
   * finds its k-nearest neighbors
   * selects one 
   * creates a new point on the line segment connecting them in the feature space
-#### Why accuracy is a bad metric for imbalanced data?
+#### Why accuracy is a bad?
 High accuracy can be achieved by predicting majority class only
 #### Evaluation metrics
 * F1-Score: The harmonic mean of precision and recall
@@ -164,12 +165,12 @@ High accuracy can be achieved by predicting majority class only
 * Same transformation logic
 * Versioned features
 ## Data Bias, Fairness & Ethics
-#### What kinds of bias exist in data?
+#### What kinds of bias?
 * Sampling bias
 * Label bias
 * Historical bias
 * Measurement bias
-#### How do you detect bias in data?
+#### Detect bias in data?
 * Slice analysis: breaking down a dataset into smaller, specific subsets (slices) based on categorical features (e.g., gender, race, age, location) to evaluate model performance, such as accuracy or error rates, within each slice
 * Group-wise metrics: calculate statistical measures of fairness to determine if outcomes differ significantly between protected groups
 * Distribution comparison
