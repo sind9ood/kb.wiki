@@ -48,7 +48,8 @@
 * Label Drift (\(P(y)\) changes): Example: A loan approval model suddenly starts approving 50% more loans because the applicant pool changed, not necessarily because the risk factors (\(X\)) did.
 * Concept Drift (\(P(y|X)\) changes): The relationship between input features and the target changes, meaning input values now mean something different
 ### Population Stability Index (PSI)
-## Exploratory Data Analysis (EDA)
+
+## 3. Exploratory Data Analysis (EDA)
 ### What do you look for during EDA?
 * Target distribution
 * Feature distributions
@@ -73,7 +74,7 @@
 * Detect bias & imbalance
 * Understand failure modes
 
-## 3. Feature Engineering
+## 4. Feature Engineering
 ### Common feature engineering
 * Numerical: scaling, log, binning
 * Categorical: one-hot, target encoding, embeddings
@@ -97,7 +98,7 @@
 * Expanding windows: Use all past data up to time t, instead of a fixed window.
 * Time-aware splits: Hold out by time --> Rolling validation --> Expanding training window
 
-## 4. Feature Scaling & Transformation
+## 5. Feature Scaling & Transformation
 #### Why do we scale features?
 * Gradient stability
 * Distance-based models
@@ -146,7 +147,7 @@ High accuracy can be achieved by predicting majority class only
 * Precision-Recall AUC (AUC-PR)
 * Matthews Correlation Coefficient (MCC): considers all four confusion matrix quadrants, providing a high score only if the prediction performs well on both negative and positive instances
 
-## 5. Data Versioning & Reproducibility & Feature Store
+## 6. Data Versioning & Reproducibility & Feature Store
 #### Why is reproducibility hard in ML?
 * Data changes
 * Random seeds
@@ -175,7 +176,7 @@ High accuracy can be achieved by predicting majority class only
 * Group-wise metrics: calculate statistical measures of fairness to determine if outcomes differ significantly between protected groups
 * Distribution comparison
 
-## 6. Multi-source Data Integration & Consistency
+## 7. Multi-source Data Integration & Consistency
 ### How do you join data with different update frequencies?
 Always join data as of a specific point in time, not “latest”
 #### Common Strategies
@@ -206,7 +207,7 @@ Always join data as of a specific point in time, not “latest”
 #### What is idempotency in data pipelines?
 Running the pipeline multiple times produces the same result
 
-## 7. Streaming & Real-Time ML Pipelines
+## 8. Streaming & Real-Time ML Pipelines
 #### What challenges exist in streaming ML pipelines?
 * Late events
 * Exactly-once semantics: Exactly-once guarantees that each event is processed in a way that its effect on the final outcome occurs exactly once, even if the system encounters network failures, retries, or node crashes
