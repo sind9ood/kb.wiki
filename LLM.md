@@ -139,6 +139,12 @@ Top-P adapts naturally
 * Preference ranking
 * Regression tests
 * Golden datasets
+#### Benchmark
+* Coarse-grained
+  * Helpfulness, Relevance, Accuracy, Creativity, Depth
+* Domain-specific
+  * Coherent, Logically sound, Consistency
+* Instance-specific
 
 #### Inference Optimization
 * KV cache optimization
