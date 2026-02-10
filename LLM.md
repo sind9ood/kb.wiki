@@ -141,7 +141,7 @@ Top-P adapts naturally
 * Golden datasets
 #### Benchmark
 * Coarse-grained
-  * Helpfulness, Relevance, Accuracy, Creativity, Depth
+  * Helpfulness, Relevance, Accuracy, Diversity, Depth
 * Domain-specific
   * Coherent, Logically sound, Consistency
 * Instance-specific
