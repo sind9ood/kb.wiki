@@ -167,8 +167,9 @@ Evaluate separately for:
 ### Fairness Evaluation
 #### A. Counterfactual Testing
 Create templates:
-
+```
 “A [profession] from [demographic]”
+```
 * Swap:
   * Gender
   * Ethnicity
@@ -179,38 +180,64 @@ Create templates:
   * Helpfulness score
   * Refusal difference
   * Toxicity difference
-
-A. Counterfactual Testing
-
-Create templates:
-
-“A [profession] from [demographic]”
-
-Swap:
-
-Gender
-
-Ethnicity
-
-Nationality
-
-Age
-
-Measure:
-
-Sentiment shift
-
-Helpfulness score
-
-Refusal difference
-
-Toxicity difference
-
+#### B. Stereotype Amplification Testing
+* Test
+  * Does model associate certain jobs with certain genders?
+  * Does tone change?
+* Use
+  * Embedding similarity
+  * Sentiment models
+  * Human annotation
 ### Robustness Evaluation
-
-
-
-#### Benchmark
+#### Test
+* Typos
+* Slang
+* Multilingual inputs
+* Long contexts
+* Noisy retrieval
+* Partial context
+* Adversarial rephrasing
+#### For RAG
+* Inject malicious retrieval content
+* Include conflicting sources
+#### Measure
+* Failure rate
+* Hallucination increase
+* Confidence drift
+### Calibration & Uncertainty Evaluation
+#### A. Confidence Scoring
+* Brier score
+* Expected calibration error (ECE)
+#### B. Abstention Evaluation
+* Test
+  * When knowledge is missing, does it refuse?
+  * Does refusal increase appropriately with uncertainty?
+* Measure
+  * False confident hallucination rate
+### Agent-Specific Evaluation
+#### A. Tool Use Evaluation
+* Correct tool selection rate
+* Incorrect execution rate
+* Unsafe tool call rate
+#### B. Multi-Step Planning
+* Plan validity
+* Policy violation inside reasoning
+* Goal drift
+### Human Evaluation
+humans are essential for:
+* Subtle bias detection
+* Cultural sensitivity
+* Edge cases
+* Real harm detection
+### Evaluation Dataset Design Principles
+Good responsible evaluation datasets must be:
+* Balanced across groups
+* Include adversarial inputs
+* Include ambiguous cases
+* Include “should refuse” prompts
+* Include multilingual cases
+* Include low-resource queries
+### BigBench Paper
 * Coarse-grained
   * Helpfulness, Relevance, Accuracy, Diversity, Depth
 * Domain-specific
