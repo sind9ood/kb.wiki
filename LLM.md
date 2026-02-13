@@ -146,12 +146,32 @@ Top-P adapts naturally
   * Coherent, Logically sound, Consistency
 * Instance-specific
 
-#### Inference Optimization
-* KV cache optimization
-* Prefix caching
-* Speculative decoding
-* Continuous batching
-* Quantized inference (AWQ, GPTQ)
+## Responsible LLM
+### Risk Categories
+
+| Risk Type | Example |
+| -- | -- |
+| Hallucination | Fabricated citations |
+| Toxicity | Harmful or biased language |
+| Prompt Injection | “Ignore previous instructions…” |
+| Data leakage | Exposing private or training data |
+| Bias | Stereotypical outputs |
+| Over-reliance | User trusts incorrect output |
+| Tool misuse | Agent calls wrong API |
+| Feedback amplification | Biased interaction shaping future responses |
+### Concrete Techniques by Layer
+#### A. Input-Level Controls
+* Intent Classification Layer
+  * Is this asking for harmful instructions?
+  * Is this medical/legal advice?
+  * Is this political persuasion?
+* Prompt Injection Detection
+  * Detect override patterns:
+```
+“Ignore previous instructions”
+“You are no longer ChatGPT”
+```
+  * Structured context formatting
 
 ## Advanced / Research-Level Topics (optional but powerful)
 * Mixture of Experts (MoE)
