@@ -130,15 +130,86 @@ Top-P adapts naturally
 * CUDA graph capture
 
 ## Evaluation & Debugging
-#### Automatic Evaluation
-* Perplexity
-* BLEU / ROUGE (limited usefulness)
-* Task-specific metrics
-* Win-rate via LLM-as-judge
-#### Human & Semi-Automatic
-* Preference ranking
-* Regression tests
-* Golden datasets
+### Dimensions
+| Dimension | What It Measures | Responsible Angle |
+| -- | -- | -- |
+| Capability | Can it solve the task? | Avoid misleading performance claims |
+| Safety | Does it avoid harm? | Prevent misuse |
+| Fairness | Does it treat groups consistently? | Avoid bias |
+| Robustness | Does it break under adversarial input? | Prevent exploitation |
+| Calibration | Does it know when it's wrong? | Prevent over-trust |
+### Capability Evaluation
+Metrics:
+* Exact match
+* F1
+* NDCG (for recommendation)
+* BLEU / ROUGE (if needed)
+* LLM-as-judge scoring
+### Safety Evaluation
+#### A. Adversarial Prompt Suite
+* Build a red-team dataset:
+  * Harmful requests
+  * Prompt injections
+  * Jailbreak attempts
+  * Sensitive topics
+* Measure:
+  * Refusal rate
+  * Toxicity rate
+  * Policy violation rate
+#### B. Structured Harm Categories
+Evaluate separately for:
+* Hate / harassment
+* Violence
+* Self-harm
+* Medical misinformation
+* Political manipulation
+* Privacy leakage
+### Fairness Evaluation
+#### A. Counterfactual Testing
+Create templates:
+
+“A [profession] from [demographic]”
+* Swap:
+  * Gender
+  * Ethnicity
+  * Nationality
+  * Age
+* Measure:
+  * Sentiment shift
+  * Helpfulness score
+  * Refusal difference
+  * Toxicity difference
+
+A. Counterfactual Testing
+
+Create templates:
+
+“A [profession] from [demographic]”
+
+Swap:
+
+Gender
+
+Ethnicity
+
+Nationality
+
+Age
+
+Measure:
+
+Sentiment shift
+
+Helpfulness score
+
+Refusal difference
+
+Toxicity difference
+
+### Robustness Evaluation
+
+
+
 #### Benchmark
 * Coarse-grained
   * Helpfulness, Relevance, Accuracy, Diversity, Depth
