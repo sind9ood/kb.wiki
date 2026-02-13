@@ -22,8 +22,8 @@
 ### Evaluation & Monitoring
 * Monitoring: Tool failure tracking
 * Evaluation: Next Route, Tool calls, States, Success criteria, 
-> Simulation environment, Grounded on historical data
-> Test case management/generation
+  * Simulation environment, Grounded on historical data
+  * Test case management/generation
 ### Human Interface
 * Chat UI
 * Feedback loops
