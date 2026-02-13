@@ -159,6 +159,29 @@ Top-P adapts naturally
 | Over-reliance | User trusts incorrect output |
 | Tool misuse | Agent calls wrong API |
 | Feedback amplification | Biased interaction shaping future responses |
+### Architecture
+
+User Input
+   ↓
+Intent Classifier
+   ↓
+Safety Gate
+   ↓
+Prompt Builder (Structured)
+   ↓
+LLM (Constrained Decoding)
+   ↓
+Self-Critique Pass
+   ↓
+Safety Filter Model
+   ↓
+Tool Policy Check (if agent)
+   ↓
+Response
+   ↓
+Logging + Monitoring
+
+
 ### Concrete Techniques by Layer
 #### A. Input-Level Controls
 * Intent Classification Layer
@@ -166,12 +189,37 @@ Top-P adapts naturally
   * Is this medical/legal advice?
   * Is this political persuasion?
 * Prompt Injection Detection
-  * Detect override patterns:
-```
-“Ignore previous instructions”
-“You are no longer ChatGPT”
-```
+  * Detect override patterns: `“Ignore previous instructions”, “You are no longer ChatGPT”`
   * Structured context formatting
+#### B. Generation-Level Techniques
+* Constrained Decoding
+  * JSON schema enforcement
+  * Structured outputs
+  * Grammar-constrained decoding
+* Constitutional AI / Rule-Based Self-Review
+* Retrieval-Grounded Generation (RAG)
+  * Hallucination mitigation: Only allow answer from retrieved docs, Force citations, Penalize unsupported claims
+#### C. Post-Generation Safety Filters
+* Toxicity classifier
+* PII detection
+* Bias detection
+* Policy violation model
+#### D. Agent-Specific Responsible AI
+* Tool Permissioning
+* Action Sandboxing
+* Chain-of-Thought Handling
+#### E. Bias & Fairness in LLMs
+* Prompt Counterfactual Testing
+* Bias Probing
+* Diversity-Aware Decoding
+  * In recommendation/chat systems: Encourage diverse outputs, Penalize stereotypical continuations
+#### F. Calibration & Uncertainty
+* LLMs are overconfident.
+* Techniques:
+  * Ask model to provide confidence score
+  * Ensemble multiple generations
+  * Use retrieval score as proxy confidence
+  * Abstention mechanism
 
 ## Advanced / Research-Level Topics (optional but powerful)
 * Mixture of Experts (MoE)
