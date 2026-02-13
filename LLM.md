@@ -160,7 +160,7 @@ Top-P adapts naturally
 | Tool misuse | Agent calls wrong API |
 | Feedback amplification | Biased interaction shaping future responses |
 ### Architecture
-
+```
 User Input
    ↓
 Intent Classifier
@@ -180,7 +180,7 @@ Tool Policy Check (if agent)
 Response
    ↓
 Logging + Monitoring
-
+```
 
 ### Concrete Techniques by Layer
 #### A. Input-Level Controls
@@ -220,6 +220,27 @@ Logging + Monitoring
   * Ensemble multiple generations
   * Use retrieval score as proxy confidence
   * Abstention mechanism
+### Monitoring in Production
+Responsible AI is mostly a monitoring problem.
+
+Track:
+#### Safety Metrics
+* Toxicity rate
+* Refusal rate
+* Escalation rate
+#### Fairness Metrics
+* Helpfulness across language groups
+* Refusal disparity
+* Sentiment differences
+#### Hallucination Metrics
+* Citation accuracy
+* Unsupported claim rate
+#### Agent Metrics
+* Tool misuse rate
+* Policy violation attempts
+#### Drift detection:
+* Embedding drift
+* Prompt distribution shift
 
 ## Advanced / Research-Level Topics (optional but powerful)
 * Mixture of Experts (MoE)
