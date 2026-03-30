@@ -9,7 +9,7 @@
 * Short term memory: Session state - Direct access or through callback context
 ### Agent orchestration and coordination
 #### Pattern A: Supervisor / Orchestrator
-'''Agent A → hands off → Agent B → Agent C'''
+```Agent A → hands off → Agent B → Agent C```
 * One central agent:
   * plans tasks
   * routes to specialized agents
