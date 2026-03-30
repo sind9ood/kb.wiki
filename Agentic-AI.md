@@ -8,7 +8,15 @@
 ### Memory Systems
 * Short term memory: Session state - Direct access or through callback context
 ### Agent orchestration and coordination
-* Hierarchical: Root agent vs Sub agents
+#### Pattern A: Supervisor / Orchestrator
+'''Agent A → hands off → Agent B → Agent C'''
+* One central agent:
+  * plans tasks
+  * routes to specialized agents
+* Other agents are treated as tools
+#### Pattern B: Handoff (decentralized agents)
+
+
 #### Overhead of multiple agents
 * Exponential Token Consumption: Each agent interaction requires LLM calls
 * "Coordination Tax": Agents must share context, update states, and negotiate, which creates a "coordination tax"
