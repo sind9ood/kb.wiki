@@ -9,14 +9,24 @@
 * Short term memory: Session state - Direct access or through callback context
 ### Agent orchestration and coordination
 #### Pattern A: Supervisor / Orchestrator
-```Agent A → hands off → Agent B → Agent C```
+```User → Orchestrator Agent → Sub-agents (as tools)```
 * One central agent:
   * plans tasks
   * routes to specialized agents
 * Other agents are treated as tools
 #### Pattern B: Handoff (decentralized agents)
-
-
+```Agent A → hands off → Agent B → Agent C```
+* Control is transferred between agents
+* User may interact with different agents dynamically
+#### Pattern C: Graph-native multi-agent (LangGraph style)
+```Router → Planner → Worker → Evaluator → Router (loop)```
+* StateGraph
+* conditional edges
+* shared state object
+#### Pattern D: Planner–Executor (hierarchical)
+* Planner agent decomposes tasks
+* Executors perform subtasks
+* Optional evaluator/refiner loop
 #### Overhead of multiple agents
 * Exponential Token Consumption: Each agent interaction requires LLM calls
 * "Coordination Tax": Agents must share context, update states, and negotiate, which creates a "coordination tax"
